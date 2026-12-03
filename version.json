@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.4/LiveBoxManager-Setup-v1.4.exe",
-  "sha256": "48a9ddc1197d624b3f69a726ff3741d5758dde461de66b35018990edac1eb493",
-  "releaseNotes": "LiveBox Manager v1.4 — Sửa triệt để Ghim sản phẩm & Gửi bình luận AI thực tế trên TikTok Shop Live:\n- Chuyển phiên điều khiển TikTok Shop sang Chrome thật chạy ẩn ngoài màn hình (--window-position=-32000,-32000) vì chế độ headless=True bị TikTok Shop chặn tải danh sách sản phẩm live\n- Sửa chuẩn thao tác gửi bình luận AI: bấm đúng nút máy bay giấy kích hoạt (arco-icon-publish_management_fill / span.cursor-pointer) thay vì Enter, hiển thị rõ thông báo từ TikTok nếu có\n- Nâng cấp Ghim sản phẩm bằng Playwright locator click + xác nhận API live_product/pin HTTP 200 (code=0), lọc chuẩn từng thẻ sản phẩm và tự đóng popup muộn (Tiếp tục / OK)",
+  "version": "1.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.5/LiveBoxManager-Setup-v1.5.exe",
+  "sha256": "2004c375053b3ab69ec84e5798d67caf8dff6d95e1d5b1dd080c62fa1ff4a8e7",
+  "releaseNotes": "LiveBox Manager v1.5 — Trả lời trực tiếp khách hỏi (@Reply) & Ẩn hoàn toàn Chrome khỏi Taskbar:\n- Trả lời bình luận AI tự động di chuột và bấm nút Trả lời (Reply) trực tiếp trên bình luận của khách trong TikTok Shop để gắn đúng at_uid + @tên_khách (tự dự phòng gắn @tên_khách nếu bình luận đã trôi, cắt gọn thông minh trong giới hạn 100 ký tự)\n- Ẩn hoàn toàn cửa sổ Chrome điều khiển ngầm khỏi Windows Taskbar và Alt-Tab (WS_EX_TOOLWINDOW + SW_SHOWNOACTIVATE) trong khi vẫn giữ đầy đủ nhân Chrome chạy ổn định",
   "mandatory": false
 }
