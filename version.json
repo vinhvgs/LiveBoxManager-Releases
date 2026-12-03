@@ -1,7 +1,7 @@
 {
-  "version": "1.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.1/LiveBoxManager-Setup-v1.1.exe",
-  "sha256": "e48b83c873e7f8bf68657b240d589c936210e208465b6ecf2747aad2d9156ac3",
-  "releaseNotes": "LiveBox Manager v1.1 — Sửa triệt để Ghim sản phẩm & AI trả lời bình luận:\n- Ghim sản phẩm: bỏ qua thẻ Voucher, đối chiếu đúng danh sách live_product/list và tự cuộn bảng ảo hóa (hỗ trợ ghim chuẩn 1..N kể cả khi giỏ có 90+ sản phẩm)\n- AI trả lời bình luận: khắc phục lỗi chặn WebSocket TikTokLive 7.x, lọc lịch sử bình luận cũ & @-reply, giới hạn đúng 100 ký tự và tự kết nối lại 24/7\n- Dùng chung 1 trình duyệt ẩn LiveControlBrowser cho mỗi thiết bị (chạy đồng thời Ghim SP & gửi trả lời AI qua khung chat chính chủ, không xung đột profile Chrome)",
+  "version": "1.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.2/LiveBoxManager-Setup-v1.2.exe",
+  "sha256": "d5d9b5cd872603dad1e23a4affc785600d44bf8138ea20df1ad0858521d35db6",
+  "releaseNotes": "LiveBox Manager v1.2 — Quản lý Profile ngoại tuyến & liên kết thiết bị:\n- Thêm mục 📂 Quản lý Profile: xem toàn bộ profile đã liên kết (Online/Ngoại tuyến), tạo Profile chạy độc lập không cần cắm ADB, sửa Cookie/AI offline, đổi tên, xóa profile\n- Hỗ trợ 🔗 Đổi liên kết ADB (chuyển trọn vẹn cấu hình, cookie, prompt, dữ liệu Chrome sang Serial/IP Wi-Fi mới khi điện thoại đổi port)\n- Hiển thị trực tiếp các Profile ngoại tuyến ngay trên lưới chính (tùy chọn bật/tắt 'Hiện Profile ngoại tuyến') để vận hành Ghim SP & AI trả lời bình luận ngay cả khi chưa cắm cáp ADB",
   "mandatory": false
 }
