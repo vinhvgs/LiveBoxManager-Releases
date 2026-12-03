@@ -1,7 +1,7 @@
 {
-  "version": "2.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.1/LiveBoxManager-Setup-v2.1.exe",
-  "sha256": "0ee08c541d4e87f6e78ead256932c394871bb05d74b3be272c6adb47bb564566",
-  "releaseNotes": "LiveBox Manager v2.1 — Xóa thiết bị rác có xác nhận, tăng tốc gỡ/ghim lại ~4x & khung thiết bị rộng dễ nhìn hơn:\n- Thêm nút xóa thiết bị (🗑) ngay trên thẻ máy kèm hộp thoại xác nhận (mặc định chọn Không để tránh xóa nhầm), tự ngắt ADB Wi-Fi và xóa địa chỉ Wi-Fi cũ khỏi lịch sử\n- Tăng tốc mạnh quy trình Gỡ ghim -> Ghim lại (bỏ chờ cứng 2.2s và bỏ cuộn lại từ đầu; dò nút chuyển sang Ghim mỗi 0.1s và bấm lại sau 0.25s, tự thử lại 1 lần nếu TikTok giới hạn tốc độ)\n- Mở rộng khung thẻ thiết bị lên 428px (khung Nhật ký 170px, nút bấm và chữ lớn hơn) & cửa sổ scrcpy mặc định 460x860",
+  "version": "2.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.2/LiveBoxManager-Setup-v2.2.exe",
+  "sha256": "db683881a10b2237df8565d780630bac314e53e747044ab435c40127ad945ac4",
+  "releaseNotes": "LiveBox Manager v2.2 — Đổi IP Wi-Fi giữ nguyên Profile & Tự khởi động lại app sau khi cập nhật:\n- Nút \"🔄 Nối Wi-Fi\" trên thẻ ngoại tuyến mở hộp thoại điền sẵn IP:Port cũ để nối lại ngay, hoặc nhập IP:Port mới thay thế để giữ nguyên toàn bộ Profile (Cookie, Kịch bản AI, Model, SP) kể cả khi đổi cả IP lẫn Port\n- Tự động khởi động lại LiveBox Manager ngay sau khi cài xong bản cập nhật OTA (/SILENT + skipifnotsilent trong Inno Setup)",
   "mandatory": false
 }
