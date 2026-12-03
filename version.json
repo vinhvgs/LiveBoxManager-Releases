@@ -1,7 +1,7 @@
 {
-  "version": "1.8",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.8/LiveBoxManager-Setup-v1.8.exe",
-  "sha256": "21aaffe42d67ee6b979ba60354efb77fbbaebe54b5455d386279e90f47b2a4c2",
-  "releaseNotes": "LiveBox Manager v1.8 — Tích hợp System Prompt lõi chống bịa thông tin & tự đồng bộ danh mục SP giỏ Live:\n- Bổ sung System Prompt lõi cố định trong tool: khóa chuẩn đầu ra JSON, chống prompt injection, khống chế câu trả lời gọn (<= 78–85 ký tự) để cộng @tên_khách luôn vừa khung 100 ký tự của TikTok\n- Tự động nạp danh mục sản phẩm trong giỏ LIVE (đồng bộ từ TikTok Shop) vào ngữ cảnh AI\n- Chặn AI tự suy đoán: khi câu hỏi của khách chưa có trong kịch bản shop, chưa có trong danh mục sản phẩm hoặc chưa biết cách xử lý, AI bắt buộc trả lời nguyên văn: \"Em cảm ơn Anh Chị đã ghé live của em ạ!\"",
+  "version": "1.9",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.9/LiveBoxManager-Setup-v1.9.exe",
+  "sha256": "8cd1d60db11be61789b410d53c97a685e9ad8d27781dd8b5040e8db486190688",
+  "releaseNotes": "LiveBox Manager v1.9 — Sửa triệt để lỗi nút Dừng AI không phản hồi:\n- Khắc phục vòng đời WebSocket của TikTokLive 7.x: client.start() trả về ngay task _event_loop_task nên phiên bản cũ bị treo ở client.disconnect() và không nhận tín hiệu dừng\n- Bổ sung ngắt kết nối an toàn có timeout (_safe_disconnect), hủy tác vụ WebSocket ngay lập tức và phản hồi nút tức thì (< 0.2s), hiển thị đầy đủ log tổng kết khi dừng",
   "mandatory": false
 }
