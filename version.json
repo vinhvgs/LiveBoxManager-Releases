@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.0/LiveBoxManager-Setup-v1.0.exe",
-  "sha256": "72c6e450bbdacc8801245d9359173a8da4a8c6e6df592ae4723f7da2d41c5254",
-  "releaseNotes": "LiveBox Manager v1.0 — Bản phát hành thương mại chính thức:\n- Quản lý đa thiết bị Android qua ADB (đa cổng, USB & Wi-Fi) + xem màn hình scrcpy sắc nét\n- AI trả lời bình luận TikTok Live realtime (kết hợp Google Gemini & 9Router, ưu tiên failover model theo thứ tự)\n- Quản lý Cookie (nhập/xuất TXT/JSON/Clipboard, mã hóa Windows DPAPI) & tự động ghim sản phẩm theo chu kỳ\n- Xác thực bản quyền ECDSA P-256 theo Device ID & tự động cập nhật xác minh SHA-256",
+  "version": "1.1",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.1/LiveBoxManager-Setup-v1.1.exe",
+  "sha256": "e48b83c873e7f8bf68657b240d589c936210e208465b6ecf2747aad2d9156ac3",
+  "releaseNotes": "LiveBox Manager v1.1 — Sửa triệt để Ghim sản phẩm & AI trả lời bình luận:\n- Ghim sản phẩm: bỏ qua thẻ Voucher, đối chiếu đúng danh sách live_product/list và tự cuộn bảng ảo hóa (hỗ trợ ghim chuẩn 1..N kể cả khi giỏ có 90+ sản phẩm)\n- AI trả lời bình luận: khắc phục lỗi chặn WebSocket TikTokLive 7.x, lọc lịch sử bình luận cũ & @-reply, giới hạn đúng 100 ký tự và tự kết nối lại 24/7\n- Dùng chung 1 trình duyệt ẩn LiveControlBrowser cho mỗi thiết bị (chạy đồng thời Ghim SP & gửi trả lời AI qua khung chat chính chủ, không xung đột profile Chrome)",
   "mandatory": false
 }
