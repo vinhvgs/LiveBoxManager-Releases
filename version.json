@@ -1,7 +1,7 @@
 {
-  "version": "1.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.2/LiveBoxManager-Setup-v1.2.exe",
-  "sha256": "d5d9b5cd872603dad1e23a4affc785600d44bf8138ea20df1ad0858521d35db6",
-  "releaseNotes": "LiveBox Manager v1.2 — Quản lý Profile ngoại tuyến & liên kết thiết bị:\n- Thêm mục 📂 Quản lý Profile: xem toàn bộ profile đã liên kết (Online/Ngoại tuyến), tạo Profile chạy độc lập không cần cắm ADB, sửa Cookie/AI offline, đổi tên, xóa profile\n- Hỗ trợ 🔗 Đổi liên kết ADB (chuyển trọn vẹn cấu hình, cookie, prompt, dữ liệu Chrome sang Serial/IP Wi-Fi mới khi điện thoại đổi port)\n- Hiển thị trực tiếp các Profile ngoại tuyến ngay trên lưới chính (tùy chọn bật/tắt 'Hiện Profile ngoại tuyến') để vận hành Ghim SP & AI trả lời bình luận ngay cả khi chưa cắm cáp ADB",
+  "version": "1.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.3/LiveBoxManager-Setup-v1.3.exe",
+  "sha256": "3aa214243351296a9772e68d8baf97911504a980cf6c034707eff04d8ff5a63c",
+  "releaseNotes": "LiveBox Manager v1.3 — Sửa triệt để lỗi Ghim sản phẩm thực tế:\n- Tự động đóng sạch các hộp thoại quảng bá của TikTok Shop (arco-modal-wrapper) đè lên nút Ghim\n- Hỗ trợ Bỏ ghim -> Ghim lại cho sản phẩm đang ghim sẵn (rất quan trọng khi đặt Số lượng SP = 1 để thẻ sản phẩm nổi lại liên tục sau mỗi 30 giây)\n- Chờ tải đủ danh sách live_product/list, dùng click chuột thật (isTrusted) và xác minh trạng thái nút sau khi bấm",
   "mandatory": false
 }
