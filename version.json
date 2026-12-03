@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.0/LiveBoxManager-Setup-v1.0.exe",
+  "sha256": "72c6e450bbdacc8801245d9359173a8da4a8c6e6df592ae4723f7da2d41c5254",
+  "releaseNotes": "LiveBox Manager v1.0 — Bản phát hành thương mại chính thức:\n- Quản lý đa thiết bị Android qua ADB (đa cổng, USB & Wi-Fi) + xem màn hình scrcpy sắc nét\n- AI trả lời bình luận TikTok Live realtime (kết hợp Google Gemini & 9Router, ưu tiên failover model theo thứ tự)\n- Quản lý Cookie (nhập/xuất TXT/JSON/Clipboard, mã hóa Windows DPAPI) & tự động ghim sản phẩm theo chu kỳ\n- Xác thực bản quyền ECDSA P-256 theo Device ID & tự động cập nhật xác minh SHA-256",
+  "mandatory": false
+}
