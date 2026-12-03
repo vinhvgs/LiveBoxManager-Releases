@@ -1,7 +1,7 @@
 {
-  "version": "1.6",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.6/LiveBoxManager-Setup-v1.6.exe",
-  "sha256": "6b87f207ed5b97bc3a6ec80a75e99932eee71d09ec4a30b45727ad8104491b57",
-  "releaseNotes": "LiveBox Manager v1.6 — Chặn hoàn toàn khung pop-up Google Translate của Chrome ngầm:\n- Tắt triệt để tính năng Google Translate tích hợp của Chrome (--disable-features=Translate,TranslateUI, --disable-notifications, --lang=vi-VN + cấu hình Preferences) để không còn nhảy khung Vietnamese/English khi khởi chạy\n- Tự động ẩn mọi cửa sổ bubble phụ của tiến trình Chrome ngầm nếu Windows kéo về màn hình chính",
+  "version": "1.7",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v1.7/LiveBoxManager-Setup-v1.7.exe",
+  "sha256": "525aeeb93385f787b260342085a07402450740e24db968914028f8a83c6402b1",
+  "releaseNotes": "LiveBox Manager v1.7 — Mở Chrome quản lý song song khi Ghim SP & Trả lời AI đang chạy ẩn:\n- Tách riêng profile Chrome ngầm (_bg) cho Ghim sản phẩm & Trả lời AI khỏi profile Chrome quản lý của thiết bị\n- Bấm 'Mở Chrome' bất cứ lúc nào ngay cả khi Ghim SP & AI đang hoạt động (không còn hộp thoại chặn), đóng Chrome quản lý không làm gián đoạn Ghim SP hay AI\n- Bỏ giới hạn tự đóng sau 5 phút trên Chrome quản lý và tự động đồng bộ cookie mới nhất sang phiên điều khiển ngầm",
   "mandatory": false
 }
