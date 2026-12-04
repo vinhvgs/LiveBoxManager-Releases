@@ -1,7 +1,7 @@
 {
-  "version": "3.0",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.0/LiveBoxManager-Setup-v3.0.exe",
-  "sha256": "37922fee0404035ad477b01cd41f0f92bd02f0146248616660ec70ddab9437b6",
-  "releaseNotes": "LiveBox Manager v3.0 — Cảnh báo CAPTCHA điện thoại ADB (kèm ảnh màn hình) & Cảnh báo lỗi Ghim/AI qua Bot Telegram:\n- Nút mới 🔔 Telegram trên thanh trên cùng: nhập Bot Token (mã hóa DPAPI) + Chat ID và có nút Gửi tin thử\n- Quét bị động 2 tầng siêu nhẹ trên các điện thoại kết nối ADB (dumpsys 12s & uiautomator --compressed 24s khi TikTok đang mở): phát hiện màn hình xác minh/CAPTCHA sẽ tự chụp ảnh màn hình điện thoại (screencap) gửi ngay về Telegram để người trực vào kéo tay\n- Tự động gửi tin báo về Bot Telegram khi Ghim SP, Trình duyệt Live hoặc Bình luận AI gặp lỗi / cookie hết hạn / thay đổi giao diện nghiêm trọng (có cooldown chống spam)",
+  "version": "3.1",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.1/LiveBoxManager-Setup-v3.1.exe",
+  "sha256": "2408d63aa54e15e430d0b56a815277005230e8ab3f5050c7cb2cde876b188ab5",
+  "releaseNotes": "LiveBox Manager v3.1:\n- Nhập kịch bản AI trực tiếp từ file .txt (Thay thế hoặc Nối thêm) & nút Copy toàn bộ kịch bản trong Cấu Hình AI\n- Mục 💡 Câu hỏi ngoài kịch bản (AI Đề Xuất Bổ Sung Kịch Bản): cho phép chỉnh sửa cả Chủ đề, Câu hỏi khách mẫu lẫn Câu trả lời trước khi thêm vào kịch bản\n- Trình duyệt Chrome điều khiển Live chạy tách biệt độc lập hoàn toàn: tắt hoặc cập nhật LiveBox Manager KHÔNG làm tắt Chrome đang mở và tự kết nối lại khi mở app",
   "mandatory": false
 }
