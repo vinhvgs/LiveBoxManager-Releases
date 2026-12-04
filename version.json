@@ -1,7 +1,7 @@
 {
-  "version": "2.9",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.9/LiveBoxManager-Setup-v2.9.exe",
-  "sha256": "ae0cf1d50735e5124cafa87cd9c2539ba1acb39859862cff562cdf380d074d0a",
-  "releaseNotes": "LiveBox Manager v2.9 — 4 lớp phòng thủ miễn nhiễm cảnh báo & đổi giao diện shop.tiktok.com + Thanh cảnh báo UI thông minh:\n- Khóa phạm vi nút Gửi chat tuyệt đối bên trong hộp cha trực tiếp của ô nhập (hết bấm nhầm banner SP bất thường 'Chi tiết') + tự dự phòng khi TikTok đổi class ô chat / nút Gửi / khung cuộn SP\n- Loại bỏ [role=\"alert\"] khỏi bộ đọc lỗi chat và chỉ báo lỗi khi có toast mới sinh ra sau khi bấm Gửi\n- Kiểm tra vật cản tại đúng tọa độ nút bằng elementFromPoint để tự đóng mọi modal/drawer/popover lạ che nút\n- Tự bỏ qua SP bị xóa/ẩn khỏi giỏ hàng sau 2 lần không thấy & tự tải lại trang khi gặp 3 lỗi cứng liên tiếp\n- Thêm thanh cảnh báo gọn không làm gián đoạn phiên live khi phát hiện shop.tiktok.com đổi giao diện (kèm nút Kiểm tra cập nhật & lưu chi tiết vào tab ⚠)",
+  "version": "3.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.0/LiveBoxManager-Setup-v3.0.exe",
+  "sha256": "37922fee0404035ad477b01cd41f0f92bd02f0146248616660ec70ddab9437b6",
+  "releaseNotes": "LiveBox Manager v3.0 — Cảnh báo CAPTCHA điện thoại ADB (kèm ảnh màn hình) & Cảnh báo lỗi Ghim/AI qua Bot Telegram:\n- Nút mới 🔔 Telegram trên thanh trên cùng: nhập Bot Token (mã hóa DPAPI) + Chat ID và có nút Gửi tin thử\n- Quét bị động 2 tầng siêu nhẹ trên các điện thoại kết nối ADB (dumpsys 12s & uiautomator --compressed 24s khi TikTok đang mở): phát hiện màn hình xác minh/CAPTCHA sẽ tự chụp ảnh màn hình điện thoại (screencap) gửi ngay về Telegram để người trực vào kéo tay\n- Tự động gửi tin báo về Bot Telegram khi Ghim SP, Trình duyệt Live hoặc Bình luận AI gặp lỗi / cookie hết hạn / thay đổi giao diện nghiêm trọng (có cooldown chống spam)",
   "mandatory": false
 }
