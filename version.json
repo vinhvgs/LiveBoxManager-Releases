@@ -1,7 +1,7 @@
 {
-  "version": "2.6",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.6/LiveBoxManager-Setup-v2.6.exe",
-  "sha256": "42de0448fcef709fcfb01381c72d799d70e046eaa174926183572458d5c13265",
-  "releaseNotes": "LiveBox Manager v2.6 — AI học bình luận LIVE & Đề xuất bổ sung kịch bản ngay trên thẻ thiết bị:\n- Thêm tab 💡 0 ngay trong khung Nhật ký từng thiết bị: tự động ghi nhận & đếm số lượt các câu hỏi khách hỏi ngoài kịch bản (FALLBACK / cần hỗ trợ), lưu riêng theo từng Profile\n- Bấm \"✨ AI Đề Xuất Bổ Sung Kịch Bản\" để AI gom nhóm câu hỏi tương tự và soạn sẵn mẫu Hỏi–Đáp (đánh dấu rõ [ĐIỀN ...] nếu thiếu số liệu thật của shop, tuyệt đối không tự bịa)\n- Duyệt chỉnh sửa & bấm Thêm vào kịch bản sẽ áp dụng nóng ngay lập tức cho phiên LIVE đang chạy (không cần dừng/bật lại AI)",
+  "version": "2.7",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.7/LiveBoxManager-Setup-v2.7.exe",
+  "sha256": "b201a226d70ab8ed087fbfbecb5d76e944d3f83c4c6ee5d1552a0f1037df21ad",
+  "releaseNotes": "LiveBox Manager v2.7 — Tách tab Nhật ký AI & Ghim SP đẹp gọn + Tự làm mới thiết bị ADB 2 tầng:\n- Tách riêng log trên từng thẻ thiết bị thành 4 tab gọn: 💬 AI | 📌 Ghim | ⚠ 0 | 💡 0 (+ nút Xóa riêng tab đang mở), tô màu từng dòng log theo trạng thái để dễ quan sát\n- Tự động quét nhẹ danh sách thiết bị ADB mỗi 12 giây (tự nhận ngay khi cắm/rút cáp USB hoặc máy đổi trạng thái, không nháy UI và không làm mất chữ đang nhập)\n- Duy trì cơ chế tự nối lại các thiết bị ADB Wi-Fi đã lưu mỗi 45 giây",
   "mandatory": false
 }
