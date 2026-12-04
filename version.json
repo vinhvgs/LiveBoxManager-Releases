@@ -1,7 +1,7 @@
 {
-  "version": "2.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.5/LiveBoxManager-Setup-v2.5.exe",
-  "sha256": "f9eaee0c3dee7b13628e4cf9fe007e4e97ffd48c528508df190826b7272bc654",
-  "releaseNotes": "LiveBox Manager v2.5 — Sửa lỗi không gõ được tiếng Việt (UniKey/EVKey) sau khi cập nhật OTA:\n- Bổ sung cờ runasoriginaluser khi tự khởi động lại app sau cài đặt/cập nhật OTA để LiveBox Manager và Chrome điều khiển Live chạy đúng quyền User thường, không còn bị Windows UIPI chặn bộ gõ tiếng Việt\n- Bổ sung --lang=vi-VN cho trình duyệt Chrome điều khiển Live\n- Kế thừa đầy đủ nâng cấp từ v2.4: mở thẳng cửa sổ rời scrcpy, tự đóng tiến trình ADB/Playwright trong thư mục app trước khi cập nhật OTA, và tăng tốc ghim sản phẩm gấp ~3 lần",
+  "version": "2.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.6/LiveBoxManager-Setup-v2.6.exe",
+  "sha256": "42de0448fcef709fcfb01381c72d799d70e046eaa174926183572458d5c13265",
+  "releaseNotes": "LiveBox Manager v2.6 — AI học bình luận LIVE & Đề xuất bổ sung kịch bản ngay trên thẻ thiết bị:\n- Thêm tab 💡 0 ngay trong khung Nhật ký từng thiết bị: tự động ghi nhận & đếm số lượt các câu hỏi khách hỏi ngoài kịch bản (FALLBACK / cần hỗ trợ), lưu riêng theo từng Profile\n- Bấm \"✨ AI Đề Xuất Bổ Sung Kịch Bản\" để AI gom nhóm câu hỏi tương tự và soạn sẵn mẫu Hỏi–Đáp (đánh dấu rõ [ĐIỀN ...] nếu thiếu số liệu thật của shop, tuyệt đối không tự bịa)\n- Duyệt chỉnh sửa & bấm Thêm vào kịch bản sẽ áp dụng nóng ngay lập tức cho phiên LIVE đang chạy (không cần dừng/bật lại AI)",
   "mandatory": false
 }
