@@ -1,7 +1,7 @@
 {
-  "version": "2.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.2/LiveBoxManager-Setup-v2.2.exe",
-  "sha256": "db683881a10b2237df8565d780630bac314e53e747044ab435c40127ad945ac4",
-  "releaseNotes": "LiveBox Manager v2.2 — Đổi IP Wi-Fi giữ nguyên Profile & Tự khởi động lại app sau khi cập nhật:\n- Nút \"🔄 Nối Wi-Fi\" trên thẻ ngoại tuyến mở hộp thoại điền sẵn IP:Port cũ để nối lại ngay, hoặc nhập IP:Port mới thay thế để giữ nguyên toàn bộ Profile (Cookie, Kịch bản AI, Model, SP) kể cả khi đổi cả IP lẫn Port\n- Tự động khởi động lại LiveBox Manager ngay sau khi cài xong bản cập nhật OTA (/SILENT + skipifnotsilent trong Inno Setup)",
+  "version": "2.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.3/LiveBoxManager-Setup-v2.3.exe",
+  "sha256": "fc9341181111322de70f4cbf5be5ffec0a5f1b5b0ce37de6e2bf97edcd90ff4b",
+  "releaseNotes": "LiveBox Manager v2.3 — Tăng tốc ghim sản phẩm gấp ~3 lần & chống trễ lịch ghim:\n- Sửa lỗi chờ phản hồi API live_product/pin bằng time.sleep làm nghẽn event-loop Playwright (chuyển sang expect_response bắt HTTP 200 tức thì), rút ngắn thời gian bỏ ghim & ghim lại từ ~6–7.5s xuống ~2.1–2.3s\n- Ưu tiên chạy ghim sản phẩm đúng hạn ngay giữa hàng đợi AI trả lời bình luận, hết bị trễ bất thường khi khách hỏi dồn dập\n- Neo mốc chu kỳ theo thời điểm bắt đầu ghim (không còn trôi chu kỳ), tối ưu đóng popup và tránh scrollIntoView thừa",
   "mandatory": false
 }
