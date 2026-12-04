@@ -1,7 +1,7 @@
 {
-  "version": "2.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.4/LiveBoxManager-Setup-v2.4.exe",
-  "sha256": "08f82750a92cd5c5885e1e49b476eaacc6394fe363a442602656d5e2a4e3a38d",
-  "releaseNotes": "LiveBox Manager v2.4 — Mở thẳng cửa sổ rời màn hình điện thoại, sửa lỗi cài cập nhật khi ADB đang chạy & tăng tốc ghim SP:\n- Bấm nút 📱 Mở/Ẩn màn hình điện thoại sẽ bật/tắt trực tiếp cửa sổ rời scrcpy (không còn qua khung bọc trung gian)\n- Sửa lỗi cập nhật OTA khi tools\\adb\\adb.exe hoặc Playwright node.exe đang chạy ngầm: bộ cài tự động đóng riêng các tiến trình trong thư mục LiveBox Manager trước khi ghi đè file (không ảnh hưởng ADB phần mềm khác)\n- Tăng tốc bỏ ghim & ghim lại sản phẩm gấp ~3 lần (~6–7.5s xuống ~2.1–2.3s), ưu tiên lịch ghim không bị trễ khi AI chat dồn dập và giữ đúng nhịp chu kỳ",
+  "version": "2.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.5/LiveBoxManager-Setup-v2.5.exe",
+  "sha256": "f9eaee0c3dee7b13628e4cf9fe007e4e97ffd48c528508df190826b7272bc654",
+  "releaseNotes": "LiveBox Manager v2.5 — Sửa lỗi không gõ được tiếng Việt (UniKey/EVKey) sau khi cập nhật OTA:\n- Bổ sung cờ runasoriginaluser khi tự khởi động lại app sau cài đặt/cập nhật OTA để LiveBox Manager và Chrome điều khiển Live chạy đúng quyền User thường, không còn bị Windows UIPI chặn bộ gõ tiếng Việt\n- Bổ sung --lang=vi-VN cho trình duyệt Chrome điều khiển Live\n- Kế thừa đầy đủ nâng cấp từ v2.4: mở thẳng cửa sổ rời scrcpy, tự đóng tiến trình ADB/Playwright trong thư mục app trước khi cập nhật OTA, và tăng tốc ghim sản phẩm gấp ~3 lần",
   "mandatory": false
 }
