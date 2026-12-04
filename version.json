@@ -1,7 +1,7 @@
 {
-  "version": "2.7",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.7/LiveBoxManager-Setup-v2.7.exe",
-  "sha256": "b201a226d70ab8ed087fbfbecb5d76e944d3f83c4c6ee5d1552a0f1037df21ad",
-  "releaseNotes": "LiveBox Manager v2.7 — Tách tab Nhật ký AI & Ghim SP đẹp gọn + Tự làm mới thiết bị ADB 2 tầng:\n- Tách riêng log trên từng thẻ thiết bị thành 4 tab gọn: 💬 AI | 📌 Ghim | ⚠ 0 | 💡 0 (+ nút Xóa riêng tab đang mở), tô màu từng dòng log theo trạng thái để dễ quan sát\n- Tự động quét nhẹ danh sách thiết bị ADB mỗi 12 giây (tự nhận ngay khi cắm/rút cáp USB hoặc máy đổi trạng thái, không nháy UI và không làm mất chữ đang nhập)\n- Duy trì cơ chế tự nối lại các thiết bị ADB Wi-Fi đã lưu mỗi 45 giây",
+  "version": "2.8",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.8/LiveBoxManager-Setup-v2.8.exe",
+  "sha256": "6c7fa6d39224b1db1a77b8c8c1915f32370060fd37cfac3634abcd29ec340969",
+  "releaseNotes": "LiveBox Manager v2.8 — Sửa triệt để lỗi Timeout 3000ms khi AI gửi bình luận trên phiên LIVE:\n- Tự đóng thêm hộp hướng dẫn m4b-tour-popover và chuyển sang click Playwright / nhấn Esc ngay khi gặp modal React cứng đầu (.arco-modal-wrapper) che khung chat\n- Bổ sung cơ chế tự phục hồi 2 nhịp khi bấm khung chat và nút Gửi (span.cursor-pointer / svg), tự dọn popup và điền lại nội dung nếu React vừa reset ô nhập\n- Ghi log lỗi gọn 1 dòng nêu rõ bước gặp sự cố thay vì xả nguyên Call log nhiều dòng",
   "mandatory": false
 }
