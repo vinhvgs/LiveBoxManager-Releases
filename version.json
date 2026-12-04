@@ -1,7 +1,7 @@
 {
-  "version": "2.8",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.8/LiveBoxManager-Setup-v2.8.exe",
-  "sha256": "6c7fa6d39224b1db1a77b8c8c1915f32370060fd37cfac3634abcd29ec340969",
-  "releaseNotes": "LiveBox Manager v2.8 — Sửa triệt để lỗi Timeout 3000ms khi AI gửi bình luận trên phiên LIVE:\n- Tự đóng thêm hộp hướng dẫn m4b-tour-popover và chuyển sang click Playwright / nhấn Esc ngay khi gặp modal React cứng đầu (.arco-modal-wrapper) che khung chat\n- Bổ sung cơ chế tự phục hồi 2 nhịp khi bấm khung chat và nút Gửi (span.cursor-pointer / svg), tự dọn popup và điền lại nội dung nếu React vừa reset ô nhập\n- Ghi log lỗi gọn 1 dòng nêu rõ bước gặp sự cố thay vì xả nguyên Call log nhiều dòng",
+  "version": "2.9",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v2.9/LiveBoxManager-Setup-v2.9.exe",
+  "sha256": "ae0cf1d50735e5124cafa87cd9c2539ba1acb39859862cff562cdf380d074d0a",
+  "releaseNotes": "LiveBox Manager v2.9 — 4 lớp phòng thủ miễn nhiễm cảnh báo & đổi giao diện shop.tiktok.com + Thanh cảnh báo UI thông minh:\n- Khóa phạm vi nút Gửi chat tuyệt đối bên trong hộp cha trực tiếp của ô nhập (hết bấm nhầm banner SP bất thường 'Chi tiết') + tự dự phòng khi TikTok đổi class ô chat / nút Gửi / khung cuộn SP\n- Loại bỏ [role=\"alert\"] khỏi bộ đọc lỗi chat và chỉ báo lỗi khi có toast mới sinh ra sau khi bấm Gửi\n- Kiểm tra vật cản tại đúng tọa độ nút bằng elementFromPoint để tự đóng mọi modal/drawer/popover lạ che nút\n- Tự bỏ qua SP bị xóa/ẩn khỏi giỏ hàng sau 2 lần không thấy & tự tải lại trang khi gặp 3 lỗi cứng liên tiếp\n- Thêm thanh cảnh báo gọn không làm gián đoạn phiên live khi phát hiện shop.tiktok.com đổi giao diện (kèm nút Kiểm tra cập nhật & lưu chi tiết vào tab ⚠)",
   "mandatory": false
 }
