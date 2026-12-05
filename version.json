@@ -1,7 +1,7 @@
 {
-  "version": "3.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.2/LiveBoxManager-Setup-v3.2.exe",
-  "sha256": "c3ef4707b5758b7016dc69b0df4ffc393acb189bacd4cf3e2fb8a0a106aa0202",
-  "releaseNotes": "LiveBox Manager v3.2 — Tối ưu CPU & RAM (Shared Headless API):\n- Gộp toàn bộ luồng Ghim SP & Trả lời bình luận AI sang 1 tiến trình Chrome headless=True dùng chung (chặn ảnh/CSS/font/media, bỏ render DOM & spin loop 150ms), giảm mạnh RAM/CPU khi chạy nhiều máy\n- Ghim/Bỏ ghim sản phẩm và gửi bình luận @Reply (at_uid) trực tiếp qua Streamer Desktop API với chữ ký X-Gnarly tự động từ phiên nhẹ\n- Tối ưu quét ADB 12s: cache cổng ADB & thông tin thiết bị online, giảm spam shell getprop",
+  "version": "3.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.3/LiveBoxManager-Setup-v3.3.exe",
+  "sha256": "795eb5611a5ce034747878fd027a7caaae96ba497c09c65370d2d98fcd1d6822",
+  "releaseNotes": "LiveBox Manager v3.3 — Nâng cấp lõi Shared Headless Async Song Song & Chia Shard:\n- Chuyển _SharedHeadlessBrowserHost sang Playwright async_api (asyncio): các thiết bị chạy song song bất đồng bộ, máy lag mạng không làm nghẽn các máy còn lại\n- Tự chia nhóm tối đa 8 thiết bị / 1 tiến trình Chrome headless=True và tự phục hồi phiên (Watchdog) nếu Chrome nền rớt bất ngờ",
   "mandatory": false
 }
