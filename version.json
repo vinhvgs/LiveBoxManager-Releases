@@ -1,7 +1,7 @@
 {
-  "version": "3.7",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.7/LiveBoxManager-Setup-v3.7.exe",
-  "sha256": "225b40d7a0890dbaac2b4d76893b953967b4ea6ff55ae9e711654fe88485f314",
-  "releaseNotes": "LiveBox Manager v3.7 (AI Đa Tin, Chống Lặp & Chuẩn Chính Sách TikTok):\n1. AI Trả Lời Đa Tin (1–3 tin nối tiếp): Câu hỏi dài/nhiều ý tự tách câu tròn ý không bị cắt cụt >100 ký tự, tự @tag tin đầu và nghỉ nhịp tự nhiên 1.35s giữa các tin.\n2. Bộ nhớ ngữ cảnh & Chống hỏi lặp / spam: Nhớ lịch sử 5 phút theo từng khách + tự nhận sản phẩm đang ghim; khách hỏi lặp nhắc nhẹ 1 lần rồi bỏ qua; giới hạn fallback tối đa 1 lần/90s/khách, hết lặp máy móc câu cảm ơn.\n3. Bảo vệ tuân thủ chính sách TikTok Shop LIVE (2 lớp System Prompt + bộ lọc chặn): Chặn tuyệt đối điều hướng nền tảng ngoài/SĐT/STK/từ phóng đại & y tế, luôn mời khách \"nhắn tin vào kênh TikTok của em\".\n4. Giãn nhịp bỏ ghim -> ghim lại (1.1s) giúp giảm xung đột render gây ngắt/giật âm thanh preview LIVE trên Chrome.",
+  "version": "3.8",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.8/LiveBoxManager-Setup-v3.8.exe",
+  "sha256": "f80d7441e9a84782b5e47252ae3aed65ecc23ecbb190083cc60354e96c1158a9",
+  "releaseNotes": "LiveBox Manager v3.8 (Telegram Đa Tài Khoản, Auto-Pair 1 Chạm & Điều Khiển 2 Chiều):\n1. Nhiều tài khoản & nhóm Telegram cùng nhận thông báo (đơn hàng mới, CAPTCHA kèm ảnh, lỗi/vi phạm LIVE, pin/nhiệt độ) với phân quyền riêng từng người (Điều khiển / Nhận TB).\n2. Tự động ghép đôi Telegram 1 chạm (Auto-Pair) ngay trong hộp thoại 🔔 Telegram — bấm START là tự điền Chat ID & tên hiển thị, không cần @userinfobot.\n3. Điều khiển LiveBox từ xa 2 chiều ngay từ điện thoại (/status, /ai on|off, /pin on|off, /startall, /stopall, /chup, /reconnect, /learned, /notify, /users, /pair, /grant, /revoke) kèm tự động xóa Webhook & chặn trùng 409 Conflict.",
   "mandatory": false
 }
