@@ -1,7 +1,7 @@
 {
-  "version": "3.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.1/LiveBoxManager-Setup-v3.1.exe",
-  "sha256": "2408d63aa54e15e430d0b56a815277005230e8ab3f5050c7cb2cde876b188ab5",
-  "releaseNotes": "LiveBox Manager v3.1:\n- Nhập kịch bản AI trực tiếp từ file .txt (Thay thế hoặc Nối thêm) & nút Copy toàn bộ kịch bản trong Cấu Hình AI\n- Mục 💡 Câu hỏi ngoài kịch bản (AI Đề Xuất Bổ Sung Kịch Bản): cho phép chỉnh sửa cả Chủ đề, Câu hỏi khách mẫu lẫn Câu trả lời trước khi thêm vào kịch bản\n- Trình duyệt Chrome điều khiển Live chạy tách biệt độc lập hoàn toàn: tắt hoặc cập nhật LiveBox Manager KHÔNG làm tắt Chrome đang mở và tự kết nối lại khi mở app",
+  "version": "3.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.2/LiveBoxManager-Setup-v3.2.exe",
+  "sha256": "c3ef4707b5758b7016dc69b0df4ffc393acb189bacd4cf3e2fb8a0a106aa0202",
+  "releaseNotes": "LiveBox Manager v3.2 — Tối ưu CPU & RAM (Shared Headless API):\n- Gộp toàn bộ luồng Ghim SP & Trả lời bình luận AI sang 1 tiến trình Chrome headless=True dùng chung (chặn ảnh/CSS/font/media, bỏ render DOM & spin loop 150ms), giảm mạnh RAM/CPU khi chạy nhiều máy\n- Ghim/Bỏ ghim sản phẩm và gửi bình luận @Reply (at_uid) trực tiếp qua Streamer Desktop API với chữ ký X-Gnarly tự động từ phiên nhẹ\n- Tối ưu quét ADB 12s: cache cổng ADB & thông tin thiết bị online, giảm spam shell getprop",
   "mandatory": false
 }
