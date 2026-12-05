@@ -1,7 +1,7 @@
 {
-  "version": "3.6",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.6/LiveBoxManager-Setup-v3.6.exe",
-  "sha256": "44246de7de84bde9ee443dec6bfe94d0186b2cbd932ed94c896b0664f71b5173",
-  "releaseNotes": "LiveBox Manager v3.6 (Hotfix Báo Đơn Hàng Mới Telegram):\n1. Sửa lỗi slot _on_new_live_order (self.cfg.tiktok_username -> self.cfg.username & self.profile_id) từng khiến tín hiệu đơn mới bị chặn trước khi sang Bot Telegram.\n2. Bổ sung lớp đối chiếu Compass Order Delta (mỗi 20s): Nếu đơn tăng trên TikTok Compass mà TikTok không đẩy banner vào user_activity_history (đơn giỏ hàng / 14 ngày), vẫn gửi ngay cảnh báo +số đơn, +GMV & lũy kế về Telegram (chống trùng hoàn toàn với user_activity_history).\n3. Giữ đầy đủ Doanh thu chuẩn Compass + AI soạn mẫu tin nhắn mồi (v3.5).",
+  "version": "3.7",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.7/LiveBoxManager-Setup-v3.7.exe",
+  "sha256": "225b40d7a0890dbaac2b4d76893b953967b4ea6ff55ae9e711654fe88485f314",
+  "releaseNotes": "LiveBox Manager v3.7 (AI Đa Tin, Chống Lặp & Chuẩn Chính Sách TikTok):\n1. AI Trả Lời Đa Tin (1–3 tin nối tiếp): Câu hỏi dài/nhiều ý tự tách câu tròn ý không bị cắt cụt >100 ký tự, tự @tag tin đầu và nghỉ nhịp tự nhiên 1.35s giữa các tin.\n2. Bộ nhớ ngữ cảnh & Chống hỏi lặp / spam: Nhớ lịch sử 5 phút theo từng khách + tự nhận sản phẩm đang ghim; khách hỏi lặp nhắc nhẹ 1 lần rồi bỏ qua; giới hạn fallback tối đa 1 lần/90s/khách, hết lặp máy móc câu cảm ơn.\n3. Bảo vệ tuân thủ chính sách TikTok Shop LIVE (2 lớp System Prompt + bộ lọc chặn): Chặn tuyệt đối điều hướng nền tảng ngoài/SĐT/STK/từ phóng đại & y tế, luôn mời khách \"nhắn tin vào kênh TikTok của em\".\n4. Giãn nhịp bỏ ghim -> ghim lại (1.1s) giúp giảm xung đột render gây ngắt/giật âm thanh preview LIVE trên Chrome.",
   "mandatory": false
 }
