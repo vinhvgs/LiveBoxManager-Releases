@@ -1,7 +1,7 @@
 {
-  "version": "3.3",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.3/LiveBoxManager-Setup-v3.3.exe",
-  "sha256": "795eb5611a5ce034747878fd027a7caaae96ba497c09c65370d2d98fcd1d6822",
-  "releaseNotes": "LiveBox Manager v3.3 — Nâng cấp lõi Shared Headless Async Song Song & Chia Shard:\n- Chuyển _SharedHeadlessBrowserHost sang Playwright async_api (asyncio): các thiết bị chạy song song bất đồng bộ, máy lag mạng không làm nghẽn các máy còn lại\n- Tự chia nhóm tối đa 8 thiết bị / 1 tiến trình Chrome headless=True và tự phục hồi phiên (Watchdog) nếu Chrome nền rớt bất ngờ",
+  "version": "3.4",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.4/LiveBoxManager-Setup-v3.4.exe",
+  "sha256": "287839afd7ab6d9fb98de991de8003a6b6cb36a0cb8291c073d8091bee5943a5",
+  "releaseNotes": "LiveBox Manager v3.4 — Bộ 5 nâng cấp tăng chuyển đổi & quản lý dàn máy:\n1. AI Smart Pin & Chọn SP chủ lực (🎯 SP/Mồi): Tích chọn SP ưu tiên theo thứ tự; khi khách hỏi tới SP trong giỏ, AI tự ghim ngay SP đó và giữ ghim\n2. Mắt xem (user_count) & Doanh thu LIVE (live_gmv) + Báo vi phạm/rớt live về Telegram\n3. Tin nhắn mồi định kỳ tùy chỉnh nội dung, chu kỳ giây & chế độ chỉ gửi khi chat vắng\n4. 📋 Copy cấu hình hàng loạt sang nhiều máy (Kịch bản, API key, Model, SP ghim, Tin mồi)\n5. Giám sát sức khỏe điện thoại ADB (Pin %, sạc, nhiệt độ °C & cảnh báo quá nhiệt / pin yếu / rớt mạng ADB)",
   "mandatory": false
 }
