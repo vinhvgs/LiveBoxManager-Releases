@@ -1,7 +1,7 @@
 {
-  "version": "3.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.5/LiveBoxManager-Setup-v3.5.exe",
-  "sha256": "aa86eee738117cda0795f99b1549095104a67357d9155c39dab5ecc6532b689f",
-  "releaseNotes": "LiveBox Manager v3.5 — Sửa nguồn Doanh thu + Báo đơn mới Telegram + AI soạn tin mồi:\n1. Doanh thu LIVE chính xác từ TikTok Compass: Đồng bộ trực tiếp từ live_analytics/detail_performance/list (GMV đã ghi nhận + Số đơn chính + Mắt xem realtime), không còn bị đứng/lệch số cũ của live_room_info/get.\n2. Báo đơn hàng mới ngay về Bot Telegram (mỗi 10s): Tự động bắt sự kiện đặt đơn LIVE (Tên & @username khách, Tên SP, STT trong giỏ, Mã SP, Giá bán, Trạng thái Đã TT / COD, thời gian đặt & Lũy kế phiên LIVE); có checkbox bật/tắt trong cấu hình Telegram.\n3. AI soạn mẫu tin nhắn mồi (✨ AI soạn mẫu): Ngay trong 🎯 SP/Mồi (Tab Tin Nhắn Mồi), bấm 1 nút để AI đọc kịch bản shop + giỏ hàng LIVE và viết sẵn 8 câu CTA tự nhiên <= 95 ký tự để import ngay.",
+  "version": "3.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.6/LiveBoxManager-Setup-v3.6.exe",
+  "sha256": "44246de7de84bde9ee443dec6bfe94d0186b2cbd932ed94c896b0664f71b5173",
+  "releaseNotes": "LiveBox Manager v3.6 (Hotfix Báo Đơn Hàng Mới Telegram):\n1. Sửa lỗi slot _on_new_live_order (self.cfg.tiktok_username -> self.cfg.username & self.profile_id) từng khiến tín hiệu đơn mới bị chặn trước khi sang Bot Telegram.\n2. Bổ sung lớp đối chiếu Compass Order Delta (mỗi 20s): Nếu đơn tăng trên TikTok Compass mà TikTok không đẩy banner vào user_activity_history (đơn giỏ hàng / 14 ngày), vẫn gửi ngay cảnh báo +số đơn, +GMV & lũy kế về Telegram (chống trùng hoàn toàn với user_activity_history).\n3. Giữ đầy đủ Doanh thu chuẩn Compass + AI soạn mẫu tin nhắn mồi (v3.5).",
   "mandatory": false
 }
