@@ -1,7 +1,7 @@
 {
-  "version": "3.11",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.11/LiveBoxManager-Setup-v3.11.exe",
-  "sha256": "15187fd38d59e675fdcbbeca6350da4cffe514d345092e6f366dcac8f6c48af5",
-  "releaseNotes": "LiveBox Manager v3.11:\n• Siết chặt System Prompt AI theo nguyên tắc \"Hỏi gì đáp nấy — đi thẳng trọng tâm\": mặc định trả lời đúng 1 tin ngắn gọn (<=75 ký tự), cấm kể lan man thông số/chính sách khách không hỏi, chỉ tách 2–3 tin khi khách thật sự hỏi từ 2 ý trở lên.\n• Hạ temperature về 0.18 giúp AI bám sát câu mẫu trong kịch bản shop, sắc nét và tự nhiên hơn.",
+  "version": "4.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.0/LiveBoxManager-Setup-v4.0.exe",
+  "sha256": "4ccc5428fefb5ab8b54c82e9a4ea5959a8db4c5f3d107d5dc97ef2b4c8f1eccd",
+  "releaseNotes": "LiveBox Manager v4.0 — Bản nâng cấp lớn 5 tính năng vận hành dàn box:\n• Tự động cảm ơn khách đặt đơn trên chat LIVE (có nút BẬT/TẮT riêng cho từng máy trong SP/Mồi -> tab Cảm Ơn Đơn & Tự Bật LIVE, mặc định TẮT; tùy chỉnh cooldown, xoay vòng mẫu câu {buyer}/{product}, hỗ trợ nhân bản sang máy khác).\n• Chống tắt nhầm + Khay hệ thống (System Tray) + Tự bật AI & Ghim khi phát hiện phiên LIVE bắt đầu + Tự động gửi Báo Cáo Tổng Kết Phiên LIVE về Telegram khi kết thúc.\n• Lọc cứng Nick bỏ qua (chủ shop/trợ lý/seeder) ngay ở Python tốn 0 token AI + Nút \"✨ AI Tạo Từ Giỏ Hàng\" tự sinh kịch bản chuẩn luật TikTok từ giỏ hàng đã đồng bộ.\n• Thanh Dashboard KPI tổng dàn box ngay trên giao diện chính (tổng máy LIVE, mắt xem, đơn hàng, doanh thu GMV, AI/Ghim đang chạy) + Lệnh /report trên Telegram xếp hạng doanh thu từng máy.\n• Sao lưu & Khôi phục toàn bộ cấu hình dạng .zip (💾 Backup), hỗ trợ 2 chế độ: An toàn (ẩn key/cookie) và Đầy đủ (chuyển máy cá nhân, tự mã hóa lại bằng DPAPI, giữ nguyên License máy đích).",
   "mandatory": false
 }
