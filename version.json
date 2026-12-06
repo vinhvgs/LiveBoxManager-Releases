@@ -1,7 +1,7 @@
 {
-  "version": "4.6",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.6/LiveBoxManager-Setup-v4.6.exe",
-  "sha256": "279ba3ffc77ce2ffb4cf7d94bb1041f21beef69a42161345ea3f83acf5c8dae5",
-  "releaseNotes": "LiveBox Manager v4.6:\n• Tối ưu độ đầy đủ thông báo đơn hàng LIVE về Telegram:\n  1) Tăng tốc quét banner hoạt động phòng LIVE (user_activity_history) từ 10s → 5s (chỉ chạy khi đang LIVE, tắt hẳn khi chưa LIVE) giúp bắt kịp đơn trước khi bị luồng tin \"bấm xem SP\" đẩy trôi khỏi bộ đệm 100 tin lúc đông khách.\n  2) Thêm đệm 12 giây chống lệch nhịp Compass + kích hoạt quét banner tức thì khi Compass nhảy đơn → đơn có banner luôn ra thông báo đầy đủ Tên khách, Tên SP, Giá, Trạng thái thanh toán & Giờ đặt, loại bỏ tình trạng tin rút gọn Compass nhảy tranh chỗ hoặc báo trùng.",
+  "version": "4.7",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.7/LiveBoxManager-Setup-v4.7.exe",
+  "sha256": "b0661b16c318fe827db015d57b3ef9594426fc966f79e408435b19aa835c9e1e",
+  "releaseNotes": "LiveBox Manager v4.7:\n• Siết chặt System Prompt lõi AI chống tự suy diễn thiếu thực tế và cấm tự bịa nhược điểm sản phẩm (không tự lấy chiều cao khách trừ kích thước ghế rồi phán \"nhô chân / bị ngắn\"; chỉ đối chiếu trực tiếp con số có sẵn).\n• Tự động SKIP các bình luận cảm thán/tán gẫu vu vơ không rõ ý mua hàng và tự động SKIP câu hỏi y tế/bệnh lý (tránh sai thực tế và tránh gậy y tế TikTok).\n• Hạ temperature về 0.12 giúp AI bám sát tuyệt đối dữ liệu thật và câu mẫu trong kịch bản shop.",
   "mandatory": false
 }
