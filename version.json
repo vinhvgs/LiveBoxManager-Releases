@@ -1,7 +1,7 @@
 {
-  "version": "4.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.5/LiveBoxManager-Setup-v4.5.exe",
-  "sha256": "c5c6aeec571186b6136111057fe5e231497c55832b2c4b5c57a4bbf00912cb8c",
-  "releaseNotes": "LiveBox Manager v4.5:\n• Mở rộng AI Quản Lý qua Telegram thêm 3 hành động trực tiếp trên phiên LIVE:\n  1) Ghim ngay / ghim thử 1 sản phẩm đích danh (VD: \"ghim thử sản phẩm 2\", \"ghim mã 2 giữ 60s\", \"ghim ghế Minh Phát\") — bỏ qua cooldown AI, tự bỏ ghim & ghim lại nếu đang ghim sẵn, tự nhường lịch vòng ghim theo thời gian giữ và báo kết quả thật từ TikTok API về Telegram.\n  2) Đổi danh sách sản phẩm ghim xoay vòng chủ lực từ xa (VD: \"chỉ ghim xoay vòng sản phẩm 2 và 4\" hoặc \"quay về ghim mặc định\").\n  3) Nhắn trực tiếp 1 câu từ Telegram lên khung chat LIVE (VD: \"nhắn lên live máy 1: Sắp hết deal voucher cả nhà bấm giỏ nhé\"), tự kiểm tra mã Punish_SELF_SEE=2 của TikTok.",
+  "version": "4.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.6/LiveBoxManager-Setup-v4.6.exe",
+  "sha256": "279ba3ffc77ce2ffb4cf7d94bb1041f21beef69a42161345ea3f83acf5c8dae5",
+  "releaseNotes": "LiveBox Manager v4.6:\n• Tối ưu độ đầy đủ thông báo đơn hàng LIVE về Telegram:\n  1) Tăng tốc quét banner hoạt động phòng LIVE (user_activity_history) từ 10s → 5s (chỉ chạy khi đang LIVE, tắt hẳn khi chưa LIVE) giúp bắt kịp đơn trước khi bị luồng tin \"bấm xem SP\" đẩy trôi khỏi bộ đệm 100 tin lúc đông khách.\n  2) Thêm đệm 12 giây chống lệch nhịp Compass + kích hoạt quét banner tức thì khi Compass nhảy đơn → đơn có banner luôn ra thông báo đầy đủ Tên khách, Tên SP, Giá, Trạng thái thanh toán & Giờ đặt, loại bỏ tình trạng tin rút gọn Compass nhảy tranh chỗ hoặc báo trùng.",
   "mandatory": false
 }
