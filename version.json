@@ -1,7 +1,7 @@
 {
-  "version": "4.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.1/LiveBoxManager-Setup-v4.1.exe",
-  "sha256": "8476455eec463c120f184b504ce6f3cfb330448a27fd681646c40cea621458c1",
-  "releaseNotes": "LiveBox Manager v4.1:\n• Bảo mật ẩn toàn bộ API Key (Google Gemini & 9Router) trên giao diện cấu hình (mặc định dạng ẩn ••••••••••••xxxx / Password, có nút Hiện/Ẩn riêng) + tự động che sạch API Key/Bot Token khỏi mọi thông báo lỗi và nhật ký.\n• Tinh chỉnh giọng văn AI trả lời bình luận chuẩn \"Đầy đủ mà ngắn gọn — không cộc lốc, không thảo mai\": trả lời tròn câu có chủ vị lịch sự (<= 78 ký tự, temperature 0.25), chỉ tách 2–3 tin khi khách hỏi nhiều ý hoặc cần giải thích trọn ý, cấm văn mẫu nịnh hót sến súa.\n• Cập nhật lệnh /report trong hướng dẫn Telegram & tài liệu huongdan.txt v4.1.",
+  "version": "4.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.2/LiveBoxManager-Setup-v4.2.exe",
+  "sha256": "99506a2c1240733a51debf1fa152ecc9b49902ae184ad7a57e0fb84606f3cef8",
+  "releaseNotes": "LiveBox Manager v4.2:\n• Khắc phục triệt để tính năng \"Tự bật Ghim SP & AI khi phát hiện phiên LIVE\": tự khởi chạy luồng theo dõi LIVE ngầm ngay khi mở app (hoặc vừa cập nhật mở lại), lập tức tự bật cả Ghim sản phẩm và AI nếu kênh đang LIVE sẵn hoặc khi phiên LIVE mới bắt đầu.\n• Giữ luồng theo dõi LIVE chạy liên tục giữa các phiên (không bị ngắt khi dừng Ghim/AI), tự reset sạch trạng thái phiên khi LIVE kết thúc để tự kích hoạt lại ở các phiên LIVE tiếp theo.",
   "mandatory": false
 }
