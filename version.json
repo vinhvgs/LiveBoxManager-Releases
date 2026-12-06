@@ -1,7 +1,7 @@
 {
-  "version": "4.0",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.0/LiveBoxManager-Setup-v4.0.exe",
-  "sha256": "4ccc5428fefb5ab8b54c82e9a4ea5959a8db4c5f3d107d5dc97ef2b4c8f1eccd",
-  "releaseNotes": "LiveBox Manager v4.0 — Bản nâng cấp lớn 5 tính năng vận hành dàn box:\n• Tự động cảm ơn khách đặt đơn trên chat LIVE (có nút BẬT/TẮT riêng cho từng máy trong SP/Mồi -> tab Cảm Ơn Đơn & Tự Bật LIVE, mặc định TẮT; tùy chỉnh cooldown, xoay vòng mẫu câu {buyer}/{product}, hỗ trợ nhân bản sang máy khác).\n• Chống tắt nhầm + Khay hệ thống (System Tray) + Tự bật AI & Ghim khi phát hiện phiên LIVE bắt đầu + Tự động gửi Báo Cáo Tổng Kết Phiên LIVE về Telegram khi kết thúc.\n• Lọc cứng Nick bỏ qua (chủ shop/trợ lý/seeder) ngay ở Python tốn 0 token AI + Nút \"✨ AI Tạo Từ Giỏ Hàng\" tự sinh kịch bản chuẩn luật TikTok từ giỏ hàng đã đồng bộ.\n• Thanh Dashboard KPI tổng dàn box ngay trên giao diện chính (tổng máy LIVE, mắt xem, đơn hàng, doanh thu GMV, AI/Ghim đang chạy) + Lệnh /report trên Telegram xếp hạng doanh thu từng máy.\n• Sao lưu & Khôi phục toàn bộ cấu hình dạng .zip (💾 Backup), hỗ trợ 2 chế độ: An toàn (ẩn key/cookie) và Đầy đủ (chuyển máy cá nhân, tự mã hóa lại bằng DPAPI, giữ nguyên License máy đích).",
+  "version": "4.1",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.1/LiveBoxManager-Setup-v4.1.exe",
+  "sha256": "8476455eec463c120f184b504ce6f3cfb330448a27fd681646c40cea621458c1",
+  "releaseNotes": "LiveBox Manager v4.1:\n• Bảo mật ẩn toàn bộ API Key (Google Gemini & 9Router) trên giao diện cấu hình (mặc định dạng ẩn ••••••••••••xxxx / Password, có nút Hiện/Ẩn riêng) + tự động che sạch API Key/Bot Token khỏi mọi thông báo lỗi và nhật ký.\n• Tinh chỉnh giọng văn AI trả lời bình luận chuẩn \"Đầy đủ mà ngắn gọn — không cộc lốc, không thảo mai\": trả lời tròn câu có chủ vị lịch sự (<= 78 ký tự, temperature 0.25), chỉ tách 2–3 tin khi khách hỏi nhiều ý hoặc cần giải thích trọn ý, cấm văn mẫu nịnh hót sến súa.\n• Cập nhật lệnh /report trong hướng dẫn Telegram & tài liệu huongdan.txt v4.1.",
   "mandatory": false
 }
