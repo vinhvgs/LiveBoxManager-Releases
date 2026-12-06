@@ -1,7 +1,7 @@
 {
-  "version": "4.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.2/LiveBoxManager-Setup-v4.2.exe",
-  "sha256": "99506a2c1240733a51debf1fa152ecc9b49902ae184ad7a57e0fb84606f3cef8",
-  "releaseNotes": "LiveBox Manager v4.2:\n• Khắc phục triệt để tính năng \"Tự bật Ghim SP & AI khi phát hiện phiên LIVE\": tự khởi chạy luồng theo dõi LIVE ngầm ngay khi mở app (hoặc vừa cập nhật mở lại), lập tức tự bật cả Ghim sản phẩm và AI nếu kênh đang LIVE sẵn hoặc khi phiên LIVE mới bắt đầu.\n• Giữ luồng theo dõi LIVE chạy liên tục giữa các phiên (không bị ngắt khi dừng Ghim/AI), tự reset sạch trạng thái phiên khi LIVE kết thúc để tự kích hoạt lại ở các phiên LIVE tiếp theo.",
+  "version": "4.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.3/LiveBoxManager-Setup-v4.3.exe",
+  "sha256": "d3ed3d37181b8dde9ed032b4912b52b6b466f6966a6ea3a1af506990b6dfaec3",
+  "releaseNotes": "LiveBox Manager v4.3:\n• Sửa nút \"🔄 Tải model Gemini\": gọi trực tiếp REST API (header x-goog-api-key, timeout 15s, không lộ key trên URL), tự đẩy toàn bộ model vừa tải lên đầu danh sách, tự xóa bộ lọc cũ nếu bị che và hiện rõ trạng thái \"⏳ Đang tải...\" / \"✓ Đã tải X model Gemini • Đang chọn: ...\".\n• Thêm khung viền xanh cyan + nền nổi bật khi chọn model hoặc API key trong toàn bộ danh sách QListWidget (giữ nguyên khung chọn kể cả khi bấm các nút + Thêm, ▲ Lên, ▼ Xuống, ✕ Xóa).\n• Thêm lớp bảo vệ _safe_on_aid trong luồng LiveControlBrowser tránh lỗi ngoại lệ TypeError.",
   "mandatory": false
 }
