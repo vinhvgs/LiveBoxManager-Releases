@@ -1,7 +1,7 @@
 {
-  "version": "3.9",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.9/LiveBoxManager-Setup-v3.9.exe",
-  "sha256": "e804a5d87f6c055e650d5e8a0bbb0777b3302345b48637349f5c60b5543f094a",
-  "releaseNotes": "LiveBox Manager v3.9 (Triệt Crash Nền, Tách Tab Telegram 1C/2C & Ghim Siêu Nhanh):\n1. Sửa triệt để lỗi nền trắng chữ mờ ở bảng danh sách Telegram (đồng bộ dark theme cho QTableWidget/QHeaderView).\n2. Tách 2 tab độc lập trong 🔔 Telegram: Tab 1 Gửi thông báo tự động (1 chiều) và Tab 2 Điều khiển LiveBox từ xa (2 chiều) có ô Bot Token riêng tùy chọn chống trùng 409.\n3. Triệt gốc lỗi app thoát đột ngột (0xc0000005 / 0xc0000409): loại bỏ cơ chế tạo/hủy QThread liên tục mỗi 12s, bảo vệ callback Playwright bằng shiboken6.isValid, và bật faulthandler ghi nhật ký crash tại %LOCALAPPDATA%\\LiveBox\\LiveBoxManager\\logs\\crash.log.\n4. Tối ưu nút \"Bắt Đầu Ghim\" phản hồi tức thì (<10ms), xả sạch hàng đợi lệnh và tái sử dụng cache giỏ hàng mới (<60s) để bắn lệnh ghim nhanh như nút Bắt Đầu AI.",
+  "version": "3.10",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.10/LiveBoxManager-Setup-v3.10.exe",
+  "sha256": "130c58ba5db2d2eeeee4aedd30a6f47408f01b2b06d2b7608c936156578fc019",
+  "releaseNotes": "LiveBox Manager v3.10:\n• Tách thanh hiển thị KPI phiên LIVE (👁 mắt xem • 🛒 đơn hàng • 💰 doanh thu GMV) xuống dòng riêng toàn chiều rộng thẻ + bật tự xuống dòng dự phòng, khắc phục triệt để lỗi bị cắt số tiền doanh thu.\n• Giữ đầy đủ toàn bộ bản sửa crash nền, tách 2 tab Telegram 1 chiều / 2 chiều và nút Bắt Đầu Ghim siêu nhanh của v3.9.",
   "mandatory": false
 }
