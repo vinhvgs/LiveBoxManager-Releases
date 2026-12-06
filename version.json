@@ -1,7 +1,7 @@
 {
-  "version": "4.3",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.3/LiveBoxManager-Setup-v4.3.exe",
-  "sha256": "d3ed3d37181b8dde9ed032b4912b52b6b466f6966a6ea3a1af506990b6dfaec3",
-  "releaseNotes": "LiveBox Manager v4.3:\n• Sửa nút \"🔄 Tải model Gemini\": gọi trực tiếp REST API (header x-goog-api-key, timeout 15s, không lộ key trên URL), tự đẩy toàn bộ model vừa tải lên đầu danh sách, tự xóa bộ lọc cũ nếu bị che và hiện rõ trạng thái \"⏳ Đang tải...\" / \"✓ Đã tải X model Gemini • Đang chọn: ...\".\n• Thêm khung viền xanh cyan + nền nổi bật khi chọn model hoặc API key trong toàn bộ danh sách QListWidget (giữ nguyên khung chọn kể cả khi bấm các nút + Thêm, ▲ Lên, ▼ Xuống, ✕ Xóa).\n• Thêm lớp bảo vệ _safe_on_aid trong luồng LiveControlBrowser tránh lỗi ngoại lệ TypeError.",
+  "version": "4.4",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.4/LiveBoxManager-Setup-v4.4.exe",
+  "sha256": "fc152805a62ac61441786a798a2baf227678346d334a1e01720e27c31e1a428c",
+  "releaseNotes": "LiveBox Manager v4.4:\n• Thêm nút \"🤖 AI Quản Lý\" trên thanh công cụ trên cùng (tách biệt hoàn toàn với cấu hình AI bình luận riêng từng điện thoại): hỗ trợ 8 nhà cung cấp AI (9Router, Google Gemini, OpenAI, Anthropic Claude, OpenRouter, DeepSeek, Groq, Custom OpenAI-compatible) với API Key ẩn & mã hóa DPAPI, tải danh sách model tự động và ô Test AI trực tiếp.\n• Nhắn tin tiếng Việt tự nhiên qua Telegram (khi bật Điều khiển 2 chiều) để hỏi báo cáo doanh thu/đơn hàng, chụp màn hình ADB, bật/tắt AI & Ghim SP, chỉnh cài đặt ghim/cảm ơn/tự bật LIVE, thêm/gỡ nick bỏ qua, bổ sung kịch bản có Hoàn tác và nhân bản cấu hình — bảo mật Zero-Secret.\n• Bổ sung phát hiện chính xác mã kiểm duyệt TikTok Punish_SELF_SEE=2 (ẩn ngầm bình luận) để không báo giả [AI đã gửi] và chặn fallback gửi lặp mù sang Webcast API phụ.",
   "mandatory": false
 }
