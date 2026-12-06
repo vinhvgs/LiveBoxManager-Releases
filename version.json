@@ -1,7 +1,7 @@
 {
-  "version": "3.8",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.8/LiveBoxManager-Setup-v3.8.exe",
-  "sha256": "f80d7441e9a84782b5e47252ae3aed65ecc23ecbb190083cc60354e96c1158a9",
-  "releaseNotes": "LiveBox Manager v3.8 (Telegram Đa Tài Khoản, Auto-Pair 1 Chạm & Điều Khiển 2 Chiều):\n1. Nhiều tài khoản & nhóm Telegram cùng nhận thông báo (đơn hàng mới, CAPTCHA kèm ảnh, lỗi/vi phạm LIVE, pin/nhiệt độ) với phân quyền riêng từng người (Điều khiển / Nhận TB).\n2. Tự động ghép đôi Telegram 1 chạm (Auto-Pair) ngay trong hộp thoại 🔔 Telegram — bấm START là tự điền Chat ID & tên hiển thị, không cần @userinfobot.\n3. Điều khiển LiveBox từ xa 2 chiều ngay từ điện thoại (/status, /ai on|off, /pin on|off, /startall, /stopall, /chup, /reconnect, /learned, /notify, /users, /pair, /grant, /revoke) kèm tự động xóa Webhook & chặn trùng 409 Conflict.",
+  "version": "3.9",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.9/LiveBoxManager-Setup-v3.9.exe",
+  "sha256": "e804a5d87f6c055e650d5e8a0bbb0777b3302345b48637349f5c60b5543f094a",
+  "releaseNotes": "LiveBox Manager v3.9 (Triệt Crash Nền, Tách Tab Telegram 1C/2C & Ghim Siêu Nhanh):\n1. Sửa triệt để lỗi nền trắng chữ mờ ở bảng danh sách Telegram (đồng bộ dark theme cho QTableWidget/QHeaderView).\n2. Tách 2 tab độc lập trong 🔔 Telegram: Tab 1 Gửi thông báo tự động (1 chiều) và Tab 2 Điều khiển LiveBox từ xa (2 chiều) có ô Bot Token riêng tùy chọn chống trùng 409.\n3. Triệt gốc lỗi app thoát đột ngột (0xc0000005 / 0xc0000409): loại bỏ cơ chế tạo/hủy QThread liên tục mỗi 12s, bảo vệ callback Playwright bằng shiboken6.isValid, và bật faulthandler ghi nhật ký crash tại %LOCALAPPDATA%\\LiveBox\\LiveBoxManager\\logs\\crash.log.\n4. Tối ưu nút \"Bắt Đầu Ghim\" phản hồi tức thì (<10ms), xả sạch hàng đợi lệnh và tái sử dụng cache giỏ hàng mới (<60s) để bắn lệnh ghim nhanh như nút Bắt Đầu AI.",
   "mandatory": false
 }
