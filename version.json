@@ -1,7 +1,7 @@
 {
-  "version": "4.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.4/LiveBoxManager-Setup-v4.4.exe",
-  "sha256": "fc152805a62ac61441786a798a2baf227678346d334a1e01720e27c31e1a428c",
-  "releaseNotes": "LiveBox Manager v4.4:\n• Thêm nút \"🤖 AI Quản Lý\" trên thanh công cụ trên cùng (tách biệt hoàn toàn với cấu hình AI bình luận riêng từng điện thoại): hỗ trợ 8 nhà cung cấp AI (9Router, Google Gemini, OpenAI, Anthropic Claude, OpenRouter, DeepSeek, Groq, Custom OpenAI-compatible) với API Key ẩn & mã hóa DPAPI, tải danh sách model tự động và ô Test AI trực tiếp.\n• Nhắn tin tiếng Việt tự nhiên qua Telegram (khi bật Điều khiển 2 chiều) để hỏi báo cáo doanh thu/đơn hàng, chụp màn hình ADB, bật/tắt AI & Ghim SP, chỉnh cài đặt ghim/cảm ơn/tự bật LIVE, thêm/gỡ nick bỏ qua, bổ sung kịch bản có Hoàn tác và nhân bản cấu hình — bảo mật Zero-Secret.\n• Bổ sung phát hiện chính xác mã kiểm duyệt TikTok Punish_SELF_SEE=2 (ẩn ngầm bình luận) để không báo giả [AI đã gửi] và chặn fallback gửi lặp mù sang Webcast API phụ.",
+  "version": "4.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.5/LiveBoxManager-Setup-v4.5.exe",
+  "sha256": "c5c6aeec571186b6136111057fe5e231497c55832b2c4b5c57a4bbf00912cb8c",
+  "releaseNotes": "LiveBox Manager v4.5:\n• Mở rộng AI Quản Lý qua Telegram thêm 3 hành động trực tiếp trên phiên LIVE:\n  1) Ghim ngay / ghim thử 1 sản phẩm đích danh (VD: \"ghim thử sản phẩm 2\", \"ghim mã 2 giữ 60s\", \"ghim ghế Minh Phát\") — bỏ qua cooldown AI, tự bỏ ghim & ghim lại nếu đang ghim sẵn, tự nhường lịch vòng ghim theo thời gian giữ và báo kết quả thật từ TikTok API về Telegram.\n  2) Đổi danh sách sản phẩm ghim xoay vòng chủ lực từ xa (VD: \"chỉ ghim xoay vòng sản phẩm 2 và 4\" hoặc \"quay về ghim mặc định\").\n  3) Nhắn trực tiếp 1 câu từ Telegram lên khung chat LIVE (VD: \"nhắn lên live máy 1: Sắp hết deal voucher cả nhà bấm giỏ nhé\"), tự kiểm tra mã Punish_SELF_SEE=2 của TikTok.",
   "mandatory": false
 }
