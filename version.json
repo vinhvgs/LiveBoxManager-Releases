@@ -1,7 +1,7 @@
 {
-  "version": "3.10",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.10/LiveBoxManager-Setup-v3.10.exe",
-  "sha256": "130c58ba5db2d2eeeee4aedd30a6f47408f01b2b06d2b7608c936156578fc019",
-  "releaseNotes": "LiveBox Manager v3.10:\n• Tách thanh hiển thị KPI phiên LIVE (👁 mắt xem • 🛒 đơn hàng • 💰 doanh thu GMV) xuống dòng riêng toàn chiều rộng thẻ + bật tự xuống dòng dự phòng, khắc phục triệt để lỗi bị cắt số tiền doanh thu.\n• Giữ đầy đủ toàn bộ bản sửa crash nền, tách 2 tab Telegram 1 chiều / 2 chiều và nút Bắt Đầu Ghim siêu nhanh của v3.9.",
+  "version": "3.11",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v3.11/LiveBoxManager-Setup-v3.11.exe",
+  "sha256": "15187fd38d59e675fdcbbeca6350da4cffe514d345092e6f366dcac8f6c48af5",
+  "releaseNotes": "LiveBox Manager v3.11:\n• Siết chặt System Prompt AI theo nguyên tắc \"Hỏi gì đáp nấy — đi thẳng trọng tâm\": mặc định trả lời đúng 1 tin ngắn gọn (<=75 ký tự), cấm kể lan man thông số/chính sách khách không hỏi, chỉ tách 2–3 tin khi khách thật sự hỏi từ 2 ý trở lên.\n• Hạ temperature về 0.18 giúp AI bám sát câu mẫu trong kịch bản shop, sắc nét và tự nhiên hơn.",
   "mandatory": false
 }
