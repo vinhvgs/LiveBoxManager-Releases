@@ -1,7 +1,7 @@
 {
-  "version": "4.8",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.8/LiveBoxManager-Setup-v4.8.exe",
-  "sha256": "a980a35ad0d6ca5729c47cc9476ee26f23f694a5c23aba345cbe3f19a7aeab4d",
-  "releaseNotes": "LiveBox Manager v4.8:\n• Tách riêng thông báo Ngắt/Kết thúc LIVE (📡 THÔNG BÁO NGẮT / KẾT THÚC LIVE) khỏi cảnh báo vi phạm thật (🚨 CẢNH BÁO VI PHẠM TIKTOK LIVE), không còn gộp chung gây nhầm lẫn.\n• Cắt bỏ tình trạng AI spam câu \"nhắn tin vào kênh TikTok của em...\" không cần thiết: tôn trọng FALLBACK + skip (vẫn lưu vào mục Học kịch bản mà không spam chat), câu hỏi xem được trong giỏ chỉ mời xem giỏ, và chỉ mời nhắn tin khi thật sự cần hỗ trợ 1-1.\n• Diệt tận gốc lỗi văng 0xC0000005 & Internal C++ object already deleted (chuyển hoàn toàn sang playwright.async_api bỏ greenlet + bảo vệ QThread bằng shiboken6.isValid), đồng thời tích hợp Watchdog tự khởi động lại sau 2 giây khi có sự cố đột ngột kèm thông báo Telegram.",
+  "version": "4.9",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.9/LiveBoxManager-Setup-v4.9.exe",
+  "sha256": "13c105dedcb8f530a779db6f4863f737b3a070f3fbd5607cfc5a929e69000453",
+  "releaseNotes": "LiveBox Manager v4.9:\n• Tăng tốc thông báo đơn hàng Telegram lên gần tức thì (~1–3s cho đơn banner, ~6–12s cho đơn Compass): đẩy nhịp quét đơn banner lên 2.5s & Compass khi đang LIVE lên 8s, rút đệm Compass từ 12s xuống 4s, bắn Telegram ngay lập tức trước khi đồng bộ Compass, và dùng kết nối Keep-Alive IPv4 (~188ms/tin).\n• Smart Pin tự động ghim luôn sản phẩm mà AI vừa gợi ý trong câu trả lời (2 lớp AI pin_idx + parser cứng bắt mã gợi ý như \"xem mã 3\", \"bán riêng ở mã số 4\", \"mã 2 mới có\", \"vào mã 24\"...).",
   "mandatory": false
 }
