@@ -1,7 +1,7 @@
 {
-  "version": "5.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.4/LiveBoxManager-Setup-v5.4.exe",
-  "sha256": "7069e7cbba02896ba3f82f3eb4582d77640043433ef709d8108119381ea40e4f",
-  "releaseNotes": "LiveBox Manager v5.4:\n• Thêm nút 🔍 Lấy ngay cạnh ô Username: tự động lấy @username TikTok trực tiếp từ Cookie / Profile đã đăng nhập (~500ms, không cần mở Chrome) và tự điền ngay sau khi đăng nhập hoặc nhập Cookie.\n• Tích hợp phát hiện & thông báo CAPTCHA thụ động cho TikTok LIVE Studio (PC) qua 3 lớp (Win32 Title + Log Tail + chụp cửa sổ PrintWindow kết hợp Windows OCR tích hợp), gửi cảnh báo kèm ảnh chụp cửa sổ về Telegram & thanh thông báo ngay cả khi không cắm điện thoại ADB.",
+  "version": "5.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.5/LiveBoxManager-Setup-v5.5.exe",
+  "sha256": "0226a028ef6372586f409822e07bef265ac035e13561b25a2dab5bdc143013f0",
+  "releaseNotes": "LiveBox Manager v5.5:\n• Chống đá văng bản quyền khi chớp mạng / Cloudflare lag: tự retry 3 lần, tách bạch lỗi mạng tạm với khóa key thật từ server, giữ ca LIVE chạy liên tục với vùng đệm 6 giờ (tự thử lại mỗi 3 phút) + chứng thực offline có chữ ký ECDSA khi khởi động lúc mạng chập chờn.\n• Theo dõi chi tiết từng máy gắn License Key trên Web Admin (Public IP + vị trí, MAC, LAN IP, Hostname, phiên bản app, hỗ trợ Kick từng máy & tìm theo IP/MAC).\n• Bảo vệ chống dịch ngược & chống xâm phạm 4 lớp trong mã máy C native (.pyd): phát hiện Debugger, công cụ RE/bắt gói tin, trỏ file hosts, chèn source rời, sai lệch SHA-256 tệp .pyd ở phía server — tự khóa phiên chạy & gửi cảnh báo kèm IP/MAC/Key về Telegram Admin.",
   "mandatory": false
 }
