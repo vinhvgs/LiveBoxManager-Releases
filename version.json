@@ -1,7 +1,7 @@
 {
-  "version": "5.0",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.0/LiveBoxManager-Setup-v5.0.exe",
-  "sha256": "c274730ad40a559883bcbb49bd64ddc821d38447de35cf782b413de92ff2b342",
-  "releaseNotes": "LiveBox Manager v5.0:\n• Sửa triệt để lỗi AI bỏ qua nhầm khách mới (\"Trùng nội dung vừa trả lời\") khi 2 khách hàng khác nhau nhắn trùng nội dung (VD cùng nhắn \"686k\", hỏi giá, khen sản phẩm...).\n• Gắn rõ tên khách vào lịch sử 3 câu shop vừa trả lời gần nhất và khóa quy tắc cứng chỉ bỏ qua hỏi lặp khi CÙNG 1 KHÁCH lặp lại ý họ vừa hỏi; khách mới luôn được trả lời bình thường với @tên_khách riêng.",
+  "version": "5.1",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.1/LiveBoxManager-Setup-v5.1.exe",
+  "sha256": "4a934c3ddc22d4327583407b88ea0666569b8b774256099c1bac62f92d179cc2",
+  "releaseNotes": "LiveBox Manager v5.1:\n• AI Tự Học từ câu trả lời thủ công của Chủ shop / Trợ lý (2 chế độ song song, chống tự học ngược 100%):\n  - Chế độ 1 (Luôn bật): Tự bắt cặp Khách hỏi → Chủ shop trả lời qua at_user/@tag (hoặc câu chưa trả lời gần nhất), lưu vào tab 💡 Học để bấm duyệt vĩnh viễn vào kịch bản.\n  - Chế độ 2 (Công tắc ON/OFF trong ⚙ Cấu Hình AI, mặc định Bật): Tự nạp nóng vào bộ nhớ tạm của phiên LIVE đang chạy (không ghi đè file kịch bản gốc) để khách khác hỏi tương tự vài giây sau là AI tự trả lời giống chủ shop & tự kết hợp Smart Pin.",
   "mandatory": false
 }
