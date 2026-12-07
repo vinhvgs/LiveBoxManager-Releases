@@ -1,7 +1,7 @@
 {
-  "version": "5.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.5/LiveBoxManager-Setup-v5.5.exe",
-  "sha256": "0226a028ef6372586f409822e07bef265ac035e13561b25a2dab5bdc143013f0",
-  "releaseNotes": "LiveBox Manager v5.5:\n• Chống đá văng bản quyền khi chớp mạng / Cloudflare lag: tự retry 3 lần, tách bạch lỗi mạng tạm với khóa key thật từ server, giữ ca LIVE chạy liên tục với vùng đệm 6 giờ (tự thử lại mỗi 3 phút) + chứng thực offline có chữ ký ECDSA khi khởi động lúc mạng chập chờn.\n• Theo dõi chi tiết từng máy gắn License Key trên Web Admin (Public IP + vị trí, MAC, LAN IP, Hostname, phiên bản app, hỗ trợ Kick từng máy & tìm theo IP/MAC).\n• Bảo vệ chống dịch ngược & chống xâm phạm 4 lớp trong mã máy C native (.pyd): phát hiện Debugger, công cụ RE/bắt gói tin, trỏ file hosts, chèn source rời, sai lệch SHA-256 tệp .pyd ở phía server — tự khóa phiên chạy & gửi cảnh báo kèm IP/MAC/Key về Telegram Admin.",
+  "version": "5.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.6/LiveBoxManager-Setup-v5.6.exe",
+  "sha256": "439d50bec5ee8820dddeac3551fccab7a14bfa27debe873ebaebbb70f1189a2e",
+  "releaseNotes": "LiveBox Manager v5.6:\n• Mới: Bảng Điều Hành LIVE thuần API siêu nhẹ (3 cột, hỗ trợ Multi-Tab trực nhiều máy, nút '🎛 Bảng LIVE (API)' trên từng máy & thanh công cụ chính — không cần mở cửa sổ Chrome nặng máy).\n• Đầy đủ chỉ số phiên LIVE realtime: Thời lượng phiên LIVE, Mắt xem / Đỉnh, Doanh thu (GMV + GPM), GMV/giờ, Đơn hàng / Khách / AOV, Lượt hiển thị (+ % vào phòng), Lượt hiển thị mỗi giờ, Lượt xem (+ người xem duy nhất) và Tương tác WebSocket.\n• Cột 1 (Bình luận & @Reply): đọc bình luận độc lập không tốn token AI khi tắt Auto AI, 5 bộ lọc thông minh, cảnh báo từ cấm TikTok trước khi gửi tay, AI gợi ý câu trả lời, tự bắt mã SP trong câu hỏi để ghim nhanh 1 chạm, 6 phím tắt trả lời nhanh F1–F6 & lưu câu trả lời tay vào kịch bản.\n• Cột 2 (Người mua & Đơn hàng): luồng đơn hàng realtime + khách mua lặp + tag '🛍 ĐÃ MUA' trên bình luận + nút 1-click Cảm ơn / @Nhắn & tab hoạt động giỏ hàng.\n• Cột 3 (Giỏ hàng & Ghim 1-Click): hiển thị mã đang ghim, doanh thu & số bán từng mã, sắp xếp bán chạy/GMV cao, Ghim / Bỏ ghim 1 chạm & xuất báo cáo phiên LIVE ra CSV.",
   "mandatory": false
 }
