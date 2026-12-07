@@ -1,7 +1,7 @@
 {
-  "version": "4.9",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.9/LiveBoxManager-Setup-v4.9.exe",
-  "sha256": "13c105dedcb8f530a779db6f4863f737b3a070f3fbd5607cfc5a929e69000453",
-  "releaseNotes": "LiveBox Manager v4.9:\n• Tăng tốc thông báo đơn hàng Telegram lên gần tức thì (~1–3s cho đơn banner, ~6–12s cho đơn Compass): đẩy nhịp quét đơn banner lên 2.5s & Compass khi đang LIVE lên 8s, rút đệm Compass từ 12s xuống 4s, bắn Telegram ngay lập tức trước khi đồng bộ Compass, và dùng kết nối Keep-Alive IPv4 (~188ms/tin).\n• Smart Pin tự động ghim luôn sản phẩm mà AI vừa gợi ý trong câu trả lời (2 lớp AI pin_idx + parser cứng bắt mã gợi ý như \"xem mã 3\", \"bán riêng ở mã số 4\", \"mã 2 mới có\", \"vào mã 24\"...).",
+  "version": "5.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.0/LiveBoxManager-Setup-v5.0.exe",
+  "sha256": "c274730ad40a559883bcbb49bd64ddc821d38447de35cf782b413de92ff2b342",
+  "releaseNotes": "LiveBox Manager v5.0:\n• Sửa triệt để lỗi AI bỏ qua nhầm khách mới (\"Trùng nội dung vừa trả lời\") khi 2 khách hàng khác nhau nhắn trùng nội dung (VD cùng nhắn \"686k\", hỏi giá, khen sản phẩm...).\n• Gắn rõ tên khách vào lịch sử 3 câu shop vừa trả lời gần nhất và khóa quy tắc cứng chỉ bỏ qua hỏi lặp khi CÙNG 1 KHÁCH lặp lại ý họ vừa hỏi; khách mới luôn được trả lời bình thường với @tên_khách riêng.",
   "mandatory": false
 }
