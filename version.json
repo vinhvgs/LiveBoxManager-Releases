@@ -1,7 +1,7 @@
 {
-  "version": "4.7",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.7/LiveBoxManager-Setup-v4.7.exe",
-  "sha256": "b0661b16c318fe827db015d57b3ef9594426fc966f79e408435b19aa835c9e1e",
-  "releaseNotes": "LiveBox Manager v4.7:\n• Siết chặt System Prompt lõi AI chống tự suy diễn thiếu thực tế và cấm tự bịa nhược điểm sản phẩm (không tự lấy chiều cao khách trừ kích thước ghế rồi phán \"nhô chân / bị ngắn\"; chỉ đối chiếu trực tiếp con số có sẵn).\n• Tự động SKIP các bình luận cảm thán/tán gẫu vu vơ không rõ ý mua hàng và tự động SKIP câu hỏi y tế/bệnh lý (tránh sai thực tế và tránh gậy y tế TikTok).\n• Hạ temperature về 0.12 giúp AI bám sát tuyệt đối dữ liệu thật và câu mẫu trong kịch bản shop.",
+  "version": "4.8",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v4.8/LiveBoxManager-Setup-v4.8.exe",
+  "sha256": "a980a35ad0d6ca5729c47cc9476ee26f23f694a5c23aba345cbe3f19a7aeab4d",
+  "releaseNotes": "LiveBox Manager v4.8:\n• Tách riêng thông báo Ngắt/Kết thúc LIVE (📡 THÔNG BÁO NGẮT / KẾT THÚC LIVE) khỏi cảnh báo vi phạm thật (🚨 CẢNH BÁO VI PHẠM TIKTOK LIVE), không còn gộp chung gây nhầm lẫn.\n• Cắt bỏ tình trạng AI spam câu \"nhắn tin vào kênh TikTok của em...\" không cần thiết: tôn trọng FALLBACK + skip (vẫn lưu vào mục Học kịch bản mà không spam chat), câu hỏi xem được trong giỏ chỉ mời xem giỏ, và chỉ mời nhắn tin khi thật sự cần hỗ trợ 1-1.\n• Diệt tận gốc lỗi văng 0xC0000005 & Internal C++ object already deleted (chuyển hoàn toàn sang playwright.async_api bỏ greenlet + bảo vệ QThread bằng shiboken6.isValid), đồng thời tích hợp Watchdog tự khởi động lại sau 2 giây khi có sự cố đột ngột kèm thông báo Telegram.",
   "mandatory": false
 }
