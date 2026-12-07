@@ -1,7 +1,7 @@
 {
-  "version": "5.3",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.3/LiveBoxManager-Setup-v5.3.exe",
-  "sha256": "7c5aae9379d4b40d3df999a2009d8aa2d3bbdf62c046e609ef18824d3e75e032",
-  "releaseNotes": "LiveBox Manager v5.3:\n• Tăng tốc báo đơn hàng Telegram theo luồng TikTok LIVE Data Screen thời gian thực (workbench/live/detail/core/stats quét 4s, đệm 2.5s), cắt hẳn độ trễ 2–3 phút của bảng Compass cũ xuống chỉ vài giây (vẫn giữ Compass làm fallback tự động kèm chống lặp đơn đơn điệu).\n• Tự đối chiếu số lượng bán từng sản phẩm trong giỏ (workbench/live/detail/product/list) để báo rõ [SP #...] tên sản phẩm, số lượng và giá trị đơn tăng thêm ngay cả khi TikTok không đẩy banner phòng LIVE.",
+  "version": "5.4",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.4/LiveBoxManager-Setup-v5.4.exe",
+  "sha256": "7069e7cbba02896ba3f82f3eb4582d77640043433ef709d8108119381ea40e4f",
+  "releaseNotes": "LiveBox Manager v5.4:\n• Thêm nút 🔍 Lấy ngay cạnh ô Username: tự động lấy @username TikTok trực tiếp từ Cookie / Profile đã đăng nhập (~500ms, không cần mở Chrome) và tự điền ngay sau khi đăng nhập hoặc nhập Cookie.\n• Tích hợp phát hiện & thông báo CAPTCHA thụ động cho TikTok LIVE Studio (PC) qua 3 lớp (Win32 Title + Log Tail + chụp cửa sổ PrintWindow kết hợp Windows OCR tích hợp), gửi cảnh báo kèm ảnh chụp cửa sổ về Telegram & thanh thông báo ngay cả khi không cắm điện thoại ADB.",
   "mandatory": false
 }
