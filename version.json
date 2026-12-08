@@ -1,7 +1,7 @@
 {
-  "version": "5.8",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.8/LiveBoxManager-Setup-v5.8.exe",
-  "sha256": "d2c76e7e232c93e587a371719ed9a87999dc019d70ab72bbe35c2130dcf3e212",
-  "releaseNotes": "LiveBox Manager v5.8:\n• Sửa triệt để lỗi crash đột ngột 0xC0000005 & lỗi lặp mỗi 12 giây (khắc phục bug refcount underflow/Use-After-Free giữa PySide6 QTimer.singleShot và Nuitka compiled_method + sửa lỗi gọi timer sai luồng ở nút quét LIVE Studio).\n• Tự động khóa cổng ADB Wi-Fi cố định :5555 (tự nâng cấp cổng mDNS ngẫu nhiên Android 11–14 sang <IP>:5555 khi nối lại).\n• Khôi phục Backup thông minh cho đa máy (PC + Laptop): giữ nguyên Tên máy Telegram của máy đang dùng và tự tắt Điều khiển 2 chiều trên máy phụ để tránh lỗi 409 Conflict; sửa đúng tiêu đề banner cảnh báo Telegram 2 chiều.",
+  "version": "5.9",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.9/LiveBoxManager-Setup-v5.9.exe",
+  "sha256": "2b30987555b93919c03e22fdf0bbf118d21c5a335e7b3335158df1e3890bdd95",
+  "releaseNotes": "LiveBox Manager v5.9:\n• Mới: Chạy luân phiên PC ↔ Laptop không đụng nhau (Khóa phiên LIVE chéo máy qua server livebox.vinhmkt.net — thẻ đang chạy trên máy kia hiện 🔒 Chạy ở [Tên Máy], không tự bật trùng; bấm Bắt đầu để Chuyển quyền 1 chạm, máy cũ tự dừng trong ~25s).\n• Mới: Nút 🟢 Máy TRỰC LIVE / ⏸ Dự phòng (Standby) ngay thanh Tổng dàn; tự bật Standby + xóa IP ADB Wi-Fi cũ + tắt Telegram 2 chiều khi khôi phục Backup sang máy tính khác.\n• Sửa triệt để lỗi crash 0xC0000005 từ Python cyclic GC chạy ngẫu nhiên trong thread C++/Qt (python312.dll!dict_traverse) bằng cách chạy dọn rác đồng bộ trên đúng GUI main thread.\n• Tối ưu log chờ mở LIVE (giảm lặp log room_id trống xuống 2 phút/lần).",
   "mandatory": false
 }
