@@ -1,7 +1,7 @@
 {
-  "version": "6.0",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.0/LiveBoxManager-Setup-v6.0.exe",
-  "sha256": "077f3784df53818824ec6b5032afb13158b22f09c6ee622a1c75fea3ca1d44e7",
-  "releaseNotes": "LiveBox Manager v6.0:\n• Giao diện sáng Daylight Pro cho Bảng Điều Hành LIVE (Thuần API): nền sáng dịu mắt (#eef3f9), thẻ trắng sắc nét (#ffffff), chữ đậm tương phản cao (#0f172a), 9 ô KPI nổi bật và phân màu rõ ràng thẻ Khách đã mua / Cần xử lý / Chủ phòng / AI trả lời giúp đọc bình luận & chốt đơn cực dễ nhìn suốt phiên LIVE dài.",
+  "version": "6.1",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.1/LiveBoxManager-Setup-v6.1.exe",
+  "sha256": "1d9ba4a7d956c8576ca8165187ba04a298f659c940d15c198edf4b8ebf682b85",
+  "releaseNotes": "LiveBox Manager v6.1:\n• Chặn tuyệt đối máy Dự phòng (Standby) hoặc máy không giữ quyền LIVE bắn trùng thông báo đơn / vi phạm / tổng kết lên Telegram (kể cả khi đang mở Bảng Điều Hành LIVE để xem).\n• Nâng cửa sổ chờ API Banner đầy đủ từ 2.5s → 7.0s kèm quét Banner nhịp cuối cho mọi máy trong bộ cài, đảm bảo Laptop Wi-Fi vẫn nhận đủ Tên khách, Mã SP, Giá, Trạng thái TT giống hệt PC.\n• Gắn rõ tên máy (— VinhPC / — Vinh LAPTOP) lên tiêu đề mọi thông báo đơn Telegram.",
   "mandatory": false
 }
