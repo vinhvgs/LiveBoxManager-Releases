@@ -1,7 +1,9 @@
 {
-  "version": "6.9",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.9/LiveBoxManager-Setup-v6.9.exe",
-  "sha256": "52c9cffcc913b13a2fd313ad29f8e27c195f762d460cc035876138c6a79e9691",
-  "releaseNotes": "LiveBox Manager v6.9:\n• Áp dụng đúng font chữ chính chủ TikTokSans từ shop.tiktok.com/workbench (đóng gói sẵn Regular/Medium/Bold/Black) cho toàn bộ Bảng Điều Hành LIVE.\n• Đổi thứ tự 3 cột: Người mua & Đơn hàng (Trái) • Bình luận & Trả lời (Giữa) • Giỏ hàng & Ghim 1-Click (Phải).\n• Đồng bộ nền tối tương phản cao cho toàn bộ nửa dưới khớp với khung Hero trên và cân chỉnh cỡ chữ vừa mắt hơn.",
-  "mandatory": false
+  "version": "7.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.0/LiveBoxManager-Setup-v7.0.exe",
+  "sha256": "ba1f5b325a171eb8b2cef0b9e1a16aae971f529c36b56037fdc9380b9ed5c8dd",
+  "releaseNotes": "LiveBox Manager v7.0:\n• Tách riêng Đơn đã tạo / Đơn thanh toán / Số món bán ra từ sự kiện (không gộp max, không dùng sales làm số đơn).\n• Bỏ trừ FIFO và đoán gộp theo SKU/thời gian gần nhau; giữ đủ chi tiết mọi mã sản phẩm (#2, #3, #4, #5, #24...) kể cả khi LIVE Data trễ pha.\n• Hàng đợi Telegram bền vững theo từng chat_id (restart vẫn gửi bù không mất/không gửi trùng, báo rõ tin chờ & lỗi).\n• Bảo mật P1/P2: khóa LIVE nguyên tử 1 PC/kênh, ZIP backup sạch bí mật, ghi JSON nguyên tử, OTA ký số ECDSA P-256 + SHA-256.",
+  "mandatory": false,
+  "payload": "{\"version\":\"7.0\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.0/LiveBoxManager-Setup-v7.0.exe\",\"sha256\":\"ba1f5b325a171eb8b2cef0b9e1a16aae971f529c36b56037fdc9380b9ed5c8dd\",\"releaseNotes\":\"LiveBox Manager v7.0:\\n• Tách riêng Đơn đã tạo / Đơn thanh toán / Số món bán ra từ sự kiện (không gộp max, không dùng sales làm số đơn).\\n• Bỏ trừ FIFO và đoán gộp theo SKU/thời gian gần nhau; giữ đủ chi tiết mọi mã sản phẩm (#2, #3, #4, #5, #24...) kể cả khi LIVE Data trễ pha.\\n• Hàng đợi Telegram bền vững theo từng chat_id (restart vẫn gửi bù không mất/không gửi trùng, báo rõ tin chờ & lỗi).\\n• Bảo mật P1/P2: khóa LIVE nguyên tử 1 PC/kênh, ZIP backup sạch bí mật, ghi JSON nguyên tử, OTA ký số ECDSA P-256 + SHA-256.\",\"mandatory\":false,\"signedAtMs\":1796731166556}",
+  "signature": "MEQCIGztY9RkrcjCSAAnUC9ugtQDGHWTNuzd+P1/xgmcnzptAiB4GMrxFpxjl82z/p1tTI/GbwQ+hGaJmrCYaX60rKRhsg=="
 }
