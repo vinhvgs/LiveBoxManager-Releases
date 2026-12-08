@@ -1,9 +1,9 @@
 {
-  "version": "7.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.2/LiveBoxManager-Setup-v7.2.exe",
-  "sha256": "383d39b71de95608a14b32e81013a6ab65d9b430f3056052ccef0255619249e6",
-  "releaseNotes": "LiveBox Manager v7.2:\n• Chuẩn hóa số đơn chính thức theo thực tế (ưu tiên main_order_count / paid_order_count thay vì created_order_count), tự động re-baseline sạch theo metric_key và khớp 1-1 với GMV / từng sản phẩm bán ra.\n• Nạp ngay tổng lượt tim & mắt xem ban đầu của phiên LIVE từ TikTokLive room/info khi vừa kết nối WebSocket (hết hiện 0 tim khi mới mở Bảng LIVE giữa phiên).",
+  "version": "7.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.3/LiveBoxManager-Setup-v7.3.exe",
+  "sha256": "3ddcce40c70f9291301fef48b5501d4fba55f0c667a5e53178e92cd269d13590",
+  "releaseNotes": "LiveBox Manager v7.3:\n• Tự động khôi phục room_id & toàn bộ thông số LIVE Data (GMV, Đơn hàng, GPM, GMV/h, Lượt hiển thị, Hiển thị/h, Lượt xem, Thời gian bắt đầu) qua insights/workbench/live/detail/room/info + room_id từ WebSocket khi streamer_desktop/live_room_info/get trả rỗng.",
   "mandatory": false,
-  "payload": "{\"version\":\"7.2\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.2/LiveBoxManager-Setup-v7.2.exe\",\"sha256\":\"383d39b71de95608a14b32e81013a6ab65d9b430f3056052ccef0255619249e6\",\"releaseNotes\":\"LiveBox Manager v7.2:\\n• Chuẩn hóa số đơn chính thức theo thực tế (ưu tiên main_order_count / paid_order_count thay vì created_order_count), tự động re-baseline sạch theo metric_key và khớp 1-1 với GMV / từng sản phẩm bán ra.\\n• Nạp ngay tổng lượt tim & mắt xem ban đầu của phiên LIVE từ TikTokLive room/info khi vừa kết nối WebSocket (hết hiện 0 tim khi mới mở Bảng LIVE giữa phiên).\",\"mandatory\":false,\"signedAtMs\":1796734224807}",
-  "signature": "MEYCIQCjVXltl2PVSAjY7/2T5Zy53BjRnpoyBcVYBrHhDGXjzAIhALNkV2QjXUz1ZPTICpWQPSdqAFz6ghIko0C7d398HW3A"
+  "payload": "{\"version\":\"7.3\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.3/LiveBoxManager-Setup-v7.3.exe\",\"sha256\":\"3ddcce40c70f9291301fef48b5501d4fba55f0c667a5e53178e92cd269d13590\",\"releaseNotes\":\"LiveBox Manager v7.3:\\n• Tự động khôi phục room_id & toàn bộ thông số LIVE Data (GMV, Đơn hàng, GPM, GMV/h, Lượt hiển thị, Hiển thị/h, Lượt xem, Thời gian bắt đầu) qua insights/workbench/live/detail/room/info + room_id từ WebSocket khi streamer_desktop/live_room_info/get trả rỗng.\",\"mandatory\":false,\"signedAtMs\":1796735087755}",
+  "signature": "MEYCIQC7VWw9SetyyM/+E4nevgYoMjzASOc0xACUqYIewQyqVQIhAOEvNuzAnfupnBQlkfPTZS5ak0Ce1As1gNR1t9PByGF6"
 }
