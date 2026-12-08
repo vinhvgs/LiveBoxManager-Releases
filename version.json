@@ -1,7 +1,7 @@
 {
-  "version": "6.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.5/LiveBoxManager-Setup-v6.5.exe",
-  "sha256": "92292ae9affd5cea3462facaa5e82e9f9933ff90b3486eba6866b08479d83fa1",
-  "releaseNotes": "LiveBox Manager v6.5:\n• Đánh số thứ tự rõ ràng ngay trên từng thẻ đơn hàng trong mục Người mua & Đơn hàng (hiển thị badge Đơn #43 hoặc Đơn #41–#42 khớp 1-1 với lũy kế phiên LIVE & Telegram, hoặc #1, #2... cho đơn lịch sử cũ).\n• Đếm đúng tổng số đơn thực tế ở tiêu đề cột và nút Đơn mới (N), đồng thời gắn đúng nhãn nguồn LIVE Data cho fallback sản phẩm.",
+  "version": "6.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.6/LiveBoxManager-Setup-v6.6.exe",
+  "sha256": "f9d2f42b4e48c019c59d3f626f6f7011fc4f3de0f6a9aa61cf547f1b008be562",
+  "releaseNotes": "LiveBox Manager v6.6:\n• Thiết kế lại phần thông số Bảng Điều Hành LIVE theo đúng giao diện TikTok LIVE Data Screen: nền gradient đỏ rượu vang → xanh ngọc trầm sang trọng, GMV đã ghi nhận cỡ lớn căn chính giữa, 2 pill kính mờ Đơn hàng & Mắt xem hiện tại, GPM/1k HT và 6 cột thông số sạch đẹp trực tiếp trên nền gradient.\n• Giữ nguyên 100% toàn bộ chỉ số real-time hiện có (Thời lượng LIVE, GMV/giờ, Lượt hiển thị, Hiển thị/giờ, Lượt xem, Tương tác WS).",
   "mandatory": false
 }
