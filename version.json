@@ -1,7 +1,7 @@
 {
-  "version": "6.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.1/LiveBoxManager-Setup-v6.1.exe",
-  "sha256": "1d9ba4a7d956c8576ca8165187ba04a298f659c940d15c198edf4b8ebf682b85",
-  "releaseNotes": "LiveBox Manager v6.1:\n• Chặn tuyệt đối máy Dự phòng (Standby) hoặc máy không giữ quyền LIVE bắn trùng thông báo đơn / vi phạm / tổng kết lên Telegram (kể cả khi đang mở Bảng Điều Hành LIVE để xem).\n• Nâng cửa sổ chờ API Banner đầy đủ từ 2.5s → 7.0s kèm quét Banner nhịp cuối cho mọi máy trong bộ cài, đảm bảo Laptop Wi-Fi vẫn nhận đủ Tên khách, Mã SP, Giá, Trạng thái TT giống hệt PC.\n• Gắn rõ tên máy (— VinhPC / — Vinh LAPTOP) lên tiêu đề mọi thông báo đơn Telegram.",
+  "version": "6.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.2/LiveBoxManager-Setup-v6.2.exe",
+  "sha256": "9ab465ac72d0d78173e08b2a137b0d639d92f4182c88a0a4511ecbfa6a0f1d43",
+  "releaseNotes": "LiveBox Manager v6.2:\n• Sửa triệt để lỗi báo thiếu đơn sau khi có khách hủy đơn (tự động hạ mốc theo dõi sau 2 nhịp LIVE Data xác nhận giảm để đơn mới kế tiếp báo đủ 100%, vẫn chặn nhiễu Compass cũ).\n• Chặn nuốt đơn khi đơn Banner & đơn giỏ hàng nổ cùng nhịp 4 giây.\n• Giữ nguyên tên & mã sản phẩm trong tin báo đơn (tách nhịp làm mới bảng SP 15 giây của Bảng LIVE không còn nuốt delta bán hàng).",
   "mandatory": false
 }
