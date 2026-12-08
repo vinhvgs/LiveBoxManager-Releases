@@ -1,7 +1,7 @@
 {
-  "version": "5.6",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.6/LiveBoxManager-Setup-v5.6.exe",
-  "sha256": "439d50bec5ee8820dddeac3551fccab7a14bfa27debe873ebaebbb70f1189a2e",
-  "releaseNotes": "LiveBox Manager v5.6:\n• Mới: Bảng Điều Hành LIVE thuần API siêu nhẹ (3 cột, hỗ trợ Multi-Tab trực nhiều máy, nút '🎛 Bảng LIVE (API)' trên từng máy & thanh công cụ chính — không cần mở cửa sổ Chrome nặng máy).\n• Đầy đủ chỉ số phiên LIVE realtime: Thời lượng phiên LIVE, Mắt xem / Đỉnh, Doanh thu (GMV + GPM), GMV/giờ, Đơn hàng / Khách / AOV, Lượt hiển thị (+ % vào phòng), Lượt hiển thị mỗi giờ, Lượt xem (+ người xem duy nhất) và Tương tác WebSocket.\n• Cột 1 (Bình luận & @Reply): đọc bình luận độc lập không tốn token AI khi tắt Auto AI, 5 bộ lọc thông minh, cảnh báo từ cấm TikTok trước khi gửi tay, AI gợi ý câu trả lời, tự bắt mã SP trong câu hỏi để ghim nhanh 1 chạm, 6 phím tắt trả lời nhanh F1–F6 & lưu câu trả lời tay vào kịch bản.\n• Cột 2 (Người mua & Đơn hàng): luồng đơn hàng realtime + khách mua lặp + tag '🛍 ĐÃ MUA' trên bình luận + nút 1-click Cảm ơn / @Nhắn & tab hoạt động giỏ hàng.\n• Cột 3 (Giỏ hàng & Ghim 1-Click): hiển thị mã đang ghim, doanh thu & số bán từng mã, sắp xếp bán chạy/GMV cao, Ghim / Bỏ ghim 1 chạm & xuất báo cáo phiên LIVE ra CSV.",
+  "version": "5.7",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.7/LiveBoxManager-Setup-v5.7.exe",
+  "sha256": "b955135085c0e74fd010ec3d12ca301627d266ff6e48f3d4fb1d81476c74b6e8",
+  "releaseNotes": "LiveBox Manager v5.7:\n• Mới: Thêm badge trạng thái theo dõi CAPTCHA TikTok LIVE Studio trực quan ngay góc phải thanh Tổng dàn (🟢 Đang canh / ⚪ Chờ mở / 🔴 CÓ CAPTCHA / ⏸ Đã tắt), tự quét sau 2.5s lúc mở app và cho phép bấm trực tiếp vào badge để quét kiểm tra tức thì.\n• Sửa giao diện nút '🔍 Lấy' username TikTok trên thẻ máy không còn bị cắt chữ (tối ưu padding cho các nút điều khiển hàng ngang).",
   "mandatory": false
 }
