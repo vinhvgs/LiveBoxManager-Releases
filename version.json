@@ -1,7 +1,7 @@
 {
-  "version": "5.7",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.7/LiveBoxManager-Setup-v5.7.exe",
-  "sha256": "b955135085c0e74fd010ec3d12ca301627d266ff6e48f3d4fb1d81476c74b6e8",
-  "releaseNotes": "LiveBox Manager v5.7:\n• Mới: Thêm badge trạng thái theo dõi CAPTCHA TikTok LIVE Studio trực quan ngay góc phải thanh Tổng dàn (🟢 Đang canh / ⚪ Chờ mở / 🔴 CÓ CAPTCHA / ⏸ Đã tắt), tự quét sau 2.5s lúc mở app và cho phép bấm trực tiếp vào badge để quét kiểm tra tức thì.\n• Sửa giao diện nút '🔍 Lấy' username TikTok trên thẻ máy không còn bị cắt chữ (tối ưu padding cho các nút điều khiển hàng ngang).",
+  "version": "5.8",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v5.8/LiveBoxManager-Setup-v5.8.exe",
+  "sha256": "d2c76e7e232c93e587a371719ed9a87999dc019d70ab72bbe35c2130dcf3e212",
+  "releaseNotes": "LiveBox Manager v5.8:\n• Sửa triệt để lỗi crash đột ngột 0xC0000005 & lỗi lặp mỗi 12 giây (khắc phục bug refcount underflow/Use-After-Free giữa PySide6 QTimer.singleShot và Nuitka compiled_method + sửa lỗi gọi timer sai luồng ở nút quét LIVE Studio).\n• Tự động khóa cổng ADB Wi-Fi cố định :5555 (tự nâng cấp cổng mDNS ngẫu nhiên Android 11–14 sang <IP>:5555 khi nối lại).\n• Khôi phục Backup thông minh cho đa máy (PC + Laptop): giữ nguyên Tên máy Telegram của máy đang dùng và tự tắt Điều khiển 2 chiều trên máy phụ để tránh lỗi 409 Conflict; sửa đúng tiêu đề banner cảnh báo Telegram 2 chiều.",
   "mandatory": false
 }
