@@ -1,7 +1,7 @@
 {
-  "version": "6.7",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.7/LiveBoxManager-Setup-v6.7.exe",
-  "sha256": "6727d98b3c5129ba891314718c972435b247a915d86233bc922a0c361b5f6bd0",
-  "releaseNotes": "LiveBox Manager v6.7:\n• Phóng đại x2 khung thông số TikTok LIVE Data (cỡ chữ GMV 64px, Đơn hàng & Mắt xem 29px, 6 chỉ số dưới 34px) giúp đọc cực rõ từ xa / cho người bị cận.\n• Chuyển 6 chỉ số từ 1 dòng sang 2 hàng × 3 cột thoáng rộng (Thời lượng LIVE, GMV/giờ, Lượt hiển thị | Hiển thị/giờ, Lượt xem, Tương tác WS) và bọc trong thanh kéo chia dọc linh hoạt.",
+  "version": "6.8",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.8/LiveBoxManager-Setup-v6.8.exe",
+  "sha256": "5737e0f62255b9d09e6c2ff08fd76d83579686361da15923b4ec48c1b1cf54ba",
+  "releaseNotes": "LiveBox Manager v6.8:\n• Cân xứng toàn bộ chữ & số liệu trong khung Hero TikTok LIVE Data (GMV 76px, pill Đơn hàng & Mắt xem 34px, pill GPM phóng lớn 22px, REAL-TIME 19px).\n• Thêm dòng kẻ mờ phân khu 1px chia 6 ô thông số (2 hàng × 3 cột) căn giữa đều với cỡ số 42px đậm nổi, loại bỏ hoàn toàn khoảng trống thừa.",
   "mandatory": false
 }
