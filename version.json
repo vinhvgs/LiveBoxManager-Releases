@@ -1,7 +1,7 @@
 {
-  "version": "6.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.4/LiveBoxManager-Setup-v6.4.exe",
-  "sha256": "5d97e87091500011d8ba8377001c7af9be32775fc8206a84355005325db425d5",
-  "releaseNotes": "LiveBox Manager v6.4:\n• Thiết kế lại toàn bộ khung KPI & Thanh điều khiển của Bảng Điều Hành LIVE (Thuần API) theo bố cục Bento hiện đại: Thẻ Hero Doanh thu (GMV) lớn nổi bật bên trái kèm GPM/1k HT, 8 thẻ KPI còn lại chia 2 hàng x 4 cột thẳng hàng từng pixel bên phải.\n• Làm nổi bật thẻ Đơn hàng (nền vàng hổ phách nhạt), bỏ hoàn toàn lỗi bo góc lệch do border-left, thêm pill tên máy & @kênh trên thanh điều khiển.",
+  "version": "6.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.5/LiveBoxManager-Setup-v6.5.exe",
+  "sha256": "92292ae9affd5cea3462facaa5e82e9f9933ff90b3486eba6866b08479d83fa1",
+  "releaseNotes": "LiveBox Manager v6.5:\n• Đánh số thứ tự rõ ràng ngay trên từng thẻ đơn hàng trong mục Người mua & Đơn hàng (hiển thị badge Đơn #43 hoặc Đơn #41–#42 khớp 1-1 với lũy kế phiên LIVE & Telegram, hoặc #1, #2... cho đơn lịch sử cũ).\n• Đếm đúng tổng số đơn thực tế ở tiêu đề cột và nút Đơn mới (N), đồng thời gắn đúng nhãn nguồn LIVE Data cho fallback sản phẩm.",
   "mandatory": false
 }
