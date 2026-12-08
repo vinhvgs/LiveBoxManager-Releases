@@ -1,7 +1,7 @@
 {
-  "version": "6.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.2/LiveBoxManager-Setup-v6.2.exe",
-  "sha256": "9ab465ac72d0d78173e08b2a137b0d639d92f4182c88a0a4511ecbfa6a0f1d43",
-  "releaseNotes": "LiveBox Manager v6.2:\n• Sửa triệt để lỗi báo thiếu đơn sau khi có khách hủy đơn (tự động hạ mốc theo dõi sau 2 nhịp LIVE Data xác nhận giảm để đơn mới kế tiếp báo đủ 100%, vẫn chặn nhiễu Compass cũ).\n• Chặn nuốt đơn khi đơn Banner & đơn giỏ hàng nổ cùng nhịp 4 giây.\n• Giữ nguyên tên & mã sản phẩm trong tin báo đơn (tách nhịp làm mới bảng SP 15 giây của Bảng LIVE không còn nuốt delta bán hàng).",
+  "version": "6.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v6.3/LiveBoxManager-Setup-v6.3.exe",
+  "sha256": "916a7446d50301e82da51c4c2f93d7d07dc37fa90ff92d3edd7e6703308da722",
+  "releaseNotes": "LiveBox Manager v6.3:\n• Chống rớt tin báo đơn trên Laptop Wi-Fi: Telegram tự động thử lại 4 lần, tự mở lại socket khi mạng rớt nhịp, tuân thủ HTTP 429 retry_after và hiện cảnh báo nếu gửi lỗi.\n• Bổ sung bộ đếm đơn đơn điệu created_order_cnt + paid_order_cnt: báo đủ 100% đơn kể cả khi có khách hủy đơn đúng lúc khách khác vừa chốt đơn, và tự dự phòng sang WB product/list nếu core/stats lỗi liên tiếp.\n• Lưu mốc đơn theo phiên LIVE (order_watermark.json): tự động bắt bù đơn phát sinh trong lúc cập nhật OTA, tắt/bật Ghim SP hoặc khởi động lại app.\n• Khớp đơn Banner theo đúng mã SP và rút credit từ 240s xuống 45s để không nuốt nhầm đơn không có banner.",
   "mandatory": false
 }
