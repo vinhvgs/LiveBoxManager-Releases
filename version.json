@@ -1,9 +1,9 @@
 {
-  "version": "8.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.1/LiveBoxManager-Setup-v8.1.exe",
-  "sha256": "28b5ae54e603148f3aa798fe5ca21b30ab73fe805d244f5d11b7cb00c73456ec",
-  "releaseNotes": "LiveBox Manager v8.1:\n• Nâng cấp kịch bản Voice AI tự nhiên như người thật: tách riêng lời nói (voice_reply, ~110–250 ký tự, 1–3 câu mạch lạc có mở–thân–kết, không cộc lốc, không ề à lê thê) khỏi tin chat TikTok 78 ký tự.\n• Xử lý tên khách thông minh khi đọc thành tiếng (tránh đọc nick ký tự rối/số dài) và tự chuẩn hóa đơn vị/ký hiệu cho CIT Voice Studio (kg → ký, cm → xen-ti-mét, k → nghìn, % → phần trăm, Anh/Chị → anh chị, #3 → mã số 3).\n• Bỏ độ trễ 1.35s giữa các đoạn chat khi chạy chế độ Chỉ đọc Voice và hiển thị trước câu Voice AI ngay trong mục Thử kịch bản.",
+  "version": "8.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.2/LiveBoxManager-Setup-v8.2.exe",
+  "sha256": "ebfca51083333637ffcd906f9f7ecc5b84fdb66be460b7849e463e54b2a76bff",
+  "releaseNotes": "LiveBox Manager v8.2:\n• Khắc phục lỗi \"[LiveBrowser] Lỗi phiên điều khiển Live: Không khởi tạo được event loop trình duyệt nền.\" khi nhiều máy/luồng khởi chạy đồng thời, sau restart/đóng luồng cũ hoặc trên Windows có asyncio policy khác chuẩn (ép dùng Windows ProactorEventLoop, tăng thời gian chờ lên 20s, tự phục hồi luồng chết & tự thử lại 1 lần khi loop đóng).\n• Bao gồm toàn bộ nâng cấp Voice AI tự nhiên (~110–250 ký tự, chuẩn phát âm TTS CIT Voice Studio) từ v8.1.",
   "mandatory": false,
-  "payload": "{\"version\":\"8.1\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.1/LiveBoxManager-Setup-v8.1.exe\",\"sha256\":\"28b5ae54e603148f3aa798fe5ca21b30ab73fe805d244f5d11b7cb00c73456ec\",\"signedAtMs\":1796812754517}",
-  "signature": "MEUCIFY432BYKCXLjFX+VizN4J5Zv6c+LRORy60+3OpIUx8pAiEAtnfQcfcNgXgeeaGxDeg0Hr/LSy3du5yg/KOyc6wO9Qg="
+  "payload": "{\"version\":\"8.2\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.2/LiveBoxManager-Setup-v8.2.exe\",\"sha256\":\"ebfca51083333637ffcd906f9f7ecc5b84fdb66be460b7849e463e54b2a76bff\",\"signedAtMs\":1796813473414}",
+  "signature": "MEQCIFtG1K0Wfc/uo1AphYzGptD/LogGAtmklVValUNGYZQAAiBjzecNLSEYMTJT9DI+4s5mB5bUI8XTvCmtq4IXB9DsVQ=="
 }
