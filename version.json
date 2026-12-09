@@ -1,9 +1,9 @@
 {
-  "version": "8.6",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.6/LiveBoxManager-Setup-v8.6.exe",
-  "sha256": "4143d248d80b0c4f3ff25673526f3f9847bc3fc52a96a1d2d6311abcf85d5153",
-  "releaseNotes": "LiveBox Manager v8.6:\n• Thêm thanh trượt chỉnh Volume giọng đọc Voice AI bình luận (10% – 250%) ngay trên Bảng điều hành LIVE (cạnh nút 🔔 Đơn / 💬 BL), chỉnh là áp dụng ngay theo thời gian thực và tự lưu cấu hình.\n• Thêm thanh trượt âm lượng đồng bộ 2 chiều với ô số trong Cấu hình AI → tab Giọng nói / TTS.\n• Bao gồm toàn bộ nâng cấp chống đứt Ghim/AI trên Laptop (v8.5) và cho phép Máy dự phòng bình luận tay (v8.4).",
+  "version": "8.7",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.7/LiveBoxManager-Setup-v8.7.exe",
+  "sha256": "d4bb2abff128f15647ab886ea674e95d04e53978d6cd23c0d20a5320c90db4bc",
+  "releaseNotes": "LiveBox Manager v8.7:\n• Khắc phục triệt để lỗi sập ứng dụng 0xC0000409 (qAbort) và RuntimeError khi đóng Bảng LIVE / Cấu hình AI lúc thread nền chưa thoát, đồng thời bổ sung logger ghi log lỗi Qt vào crash.log.\n• Thiết kế lại giao diện Card Thiết Bị phong cách Sci-Fi Aerospace HUD: khung vát góc cyber, lưới micro-dot, ngàm ngắm 4 góc, thanh telemetry trên đỉnh, huy hiệu số máy vát cạnh neon và tách 2 cụm module PIN.ENGINE // NEURAL.AI rõ nét.\n• Sửa toàn bộ lỗi tràn/cắt chữ trên card (Chrome đang mở, Profile đã lưu, IP/Pin/Nhiệt độ) và thay ô chọn Chỉ đọc bằng công tắc trượt neon.",
   "mandatory": false,
-  "payload": "{\"version\":\"8.6\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.6/LiveBoxManager-Setup-v8.6.exe\",\"sha256\":\"4143d248d80b0c4f3ff25673526f3f9847bc3fc52a96a1d2d6311abcf85d5153\",\"signedAtMs\":1796826784127}",
-  "signature": "MEYCIQCoYp8V7fMTMktlMzEiQf+qIGcgbpuyq0A6I1PhUlKMfwIhAKPnDXvgm5OKHGieAno2TvrWHJsieuOzJ48F43rNIpZG"
+  "payload": "{\"version\":\"8.7\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.7/LiveBoxManager-Setup-v8.7.exe\",\"sha256\":\"d4bb2abff128f15647ab886ea674e95d04e53978d6cd23c0d20a5320c90db4bc\",\"signedAtMs\":1796835429371}",
+  "signature": "MEQCIAVejh+7KLDwuw1GuNIuRfK8g4CoCrGL82Nm9zGPBvg+AiAvpbUKtQypIws6kHh3pPPykYsHgdiJv7me0t5AP51VUg=="
 }
