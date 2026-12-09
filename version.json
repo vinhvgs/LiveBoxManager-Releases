@@ -1,9 +1,9 @@
 {
-  "version": "8.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.5/LiveBoxManager-Setup-v8.5.exe",
-  "sha256": "3695281de53d5255229fc92a21ae5931419ea70475c82c81e0543fbb19a6061c",
-  "releaseNotes": "LiveBox Manager v8.5:\n• Khắc phục tình trạng Laptop hay bị dừng Ghim SP & Bình luận AI khi mạng chập chờn / Sleep: nâng TTL khóa LIVE lên 180s, gia hạn mỗi 20s kèm tự thử lại và tự khôi phục Ghim SP + AI ngay khi nối lại mạng (trừ khi máy khác đã tiếp quản).\n• Bọc chống crash/timeout cho LiveControlBrowser & _SharedHeadlessBrowserHost khi trang Playwright đóng bất ngờ hoặc lag API.\n• Vá lỗi khởi động AttributeError (btn_telegram) trong crash.log & bao gồm toàn bộ tính năng Máy dự phòng bình luận tay từ v8.4.",
+  "version": "8.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.6/LiveBoxManager-Setup-v8.6.exe",
+  "sha256": "4143d248d80b0c4f3ff25673526f3f9847bc3fc52a96a1d2d6311abcf85d5153",
+  "releaseNotes": "LiveBox Manager v8.6:\n• Thêm thanh trượt chỉnh Volume giọng đọc Voice AI bình luận (10% – 250%) ngay trên Bảng điều hành LIVE (cạnh nút 🔔 Đơn / 💬 BL), chỉnh là áp dụng ngay theo thời gian thực và tự lưu cấu hình.\n• Thêm thanh trượt âm lượng đồng bộ 2 chiều với ô số trong Cấu hình AI → tab Giọng nói / TTS.\n• Bao gồm toàn bộ nâng cấp chống đứt Ghim/AI trên Laptop (v8.5) và cho phép Máy dự phòng bình luận tay (v8.4).",
   "mandatory": false,
-  "payload": "{\"version\":\"8.5\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.5/LiveBoxManager-Setup-v8.5.exe\",\"sha256\":\"3695281de53d5255229fc92a21ae5931419ea70475c82c81e0543fbb19a6061c\",\"signedAtMs\":1796826205457}",
-  "signature": "MEUCIQDSR9C+qc6MEng3Hs05oO2iBJW7oZKeSWJK94BSZWWufwIgSAGlGe7iWHmrA2GKiSc3pLDK41BKT1JKmrdzJNMMfEA="
+  "payload": "{\"version\":\"8.6\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.6/LiveBoxManager-Setup-v8.6.exe\",\"sha256\":\"4143d248d80b0c4f3ff25673526f3f9847bc3fc52a96a1d2d6311abcf85d5153\",\"signedAtMs\":1796826784127}",
+  "signature": "MEYCIQCoYp8V7fMTMktlMzEiQf+qIGcgbpuyq0A6I1PhUlKMfwIhAKPnDXvgm5OKHGieAno2TvrWHJsieuOzJ48F43rNIpZG"
 }
