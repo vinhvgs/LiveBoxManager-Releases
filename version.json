@@ -1,9 +1,9 @@
 {
-  "version": "8.3",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.3/LiveBoxManager-Setup-v8.3.exe",
-  "sha256": "1ffb5e0d82b9d277f54e8d5581e3280a97d6e1c8d83ffe69119cba21f8f33fbe",
-  "releaseNotes": "LiveBox Manager v8.3:\n• Thiết kế lại toàn bộ 4 khu vực Bảng điều hành LIVE theo giao diện sáng thanh thoát với font chữ thường (regular), dễ nhìn, không bị nặng chữ Bold.\n• Chia khung bảng có vạch ngăn cột thẳng hàng cho cả Cột 1 (Người mua & Đơn hàng: Đơn·Giờ | Khách & Sản phẩm | Giá trị, rút gọn dòng đối soát) lẫn Cột 3 (Giỏ hàng & Ghim 1-Click: Mã | Sản phẩm | Giá·Đã bán | Thao tác).\n• Nâng cấp Cột 2 (Bình luận & Trả lời trực tiếp): thụt lề phân tách rõ tin Chủ phòng/Shop với khách, badge căn phải gọn gàng, đóng khung khu Trả lời nhanh F1–F6 sắc nét và cân chỉnh 2 glass pill trên Hero Board đỏ không cắt/đè chữ.",
+  "version": "8.4",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.4/LiveBoxManager-Setup-v8.4.exe",
+  "sha256": "6c10dc1c3dcc4ea9dc090ccb04cb8271e2770d0f41ad71d16a34b49eb5e46044",
+  "releaseNotes": "LiveBox Manager v8.4:\n• Sửa lỗi khung Đang ghim hiện số '0' khi phòng LIVE chưa ghim sản phẩm (chuẩn hóa ID rỗng và tự cập nhật tên SP khi giỏ hàng đồng bộ).\n• Cho phép Máy dự phòng (Standby) bình luận tay trực tiếp trong Bảng điều hành LIVE (nhập chat, @Reply, ✨ AI gợi ý, F1–F6, @Nhắn, Cảm ơn) mà không cướp quyền khóa Auto AI / Ghim SP của máy chính.\n• Ổn định bộ test TTS & hồi quy hàng đợi đơn hàng / standby.",
   "mandatory": false,
-  "payload": "{\"version\":\"8.3\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.3/LiveBoxManager-Setup-v8.3.exe\",\"sha256\":\"1ffb5e0d82b9d277f54e8d5581e3280a97d6e1c8d83ffe69119cba21f8f33fbe\",\"signedAtMs\":1796817603762}",
-  "signature": "MEQCIDkEO0fhrg0Ia5wVoIh60vaS6FFxfJQuO2IfdNRc2xHoAiBuU9CJ7PxrkW+tqNHTQiZZFg/tUDMDBFo3N6b++FLtUA=="
+  "payload": "{\"version\":\"8.4\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.4/LiveBoxManager-Setup-v8.4.exe\",\"sha256\":\"6c10dc1c3dcc4ea9dc090ccb04cb8271e2770d0f41ad71d16a34b49eb5e46044\",\"signedAtMs\":1796819256684}",
+  "signature": "MEUCIB/2BlclT5sy2rrTsXcX3CMYGnVhr7SPK+P6NQm+5g2LAiEAh3fz0pADK1fsKAGsgEOLyoMHnX++2rRXs1Ej0b4WDr4="
 }
