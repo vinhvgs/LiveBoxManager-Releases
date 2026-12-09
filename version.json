@@ -1,9 +1,9 @@
 {
-  "version": "7.6",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.6/LiveBoxManager-Setup-v7.6.exe",
-  "sha256": "ab46016d8e666ca5a4bcf4f500f12b4c464591a2d3fa4133db4f16afb85814d1",
-  "releaseNotes": "LiveBox Manager v7.6:\n• Sửa lỗi thiếu module stdlib wave/winsound trong bản đóng gói v7.5 (đã thêm kiểm tra tự động toàn bộ import đóng gói & smoke-test tiến trình --child).\n• AI trả lời bình luận bằng giọng nói qua CIT Voice Studio (http://127.0.0.1:8001), mặc định giọng NhuLoan, hỗ trợ bơm thẳng qua OpenVirtualCam v2.5+ (ADB) hoặc phát qua Loa / VB-Cable trên PC.",
+  "version": "7.7",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.7/LiveBoxManager-Setup-v7.7.exe",
+  "sha256": "1aaf9476cc70bdd03119ee99756820261d076361eb4526033c02065832bf80d9",
+  "releaseNotes": "LiveBox Manager v7.7:\n• Chuyển CitVoiceClient sang httpx (bỏ qua proxy/VPN) để hết lỗi ngắt kết nối WinError 10054 khi gọi CIT Voice Studio.\n• Hiển thị hướng dẫn rõ khi CIT Voice Studio chưa mở trên máy hoặc Laptop chưa bật Truy cập LAN (WinError 10061).\n• Gồm đầy đủ đọc bình luận giọng NhuLoan + bơm OpenVirtualCam v2.5+ (ADB) / Loa PC.",
   "mandatory": false,
-  "payload": "{\"version\":\"7.6\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.6/LiveBoxManager-Setup-v7.6.exe\",\"sha256\":\"ab46016d8e666ca5a4bcf4f500f12b4c464591a2d3fa4133db4f16afb85814d1\",\"releaseNotes\":\"LiveBox Manager v7.6:\\n• Sửa lỗi thiếu module stdlib wave/winsound trong bản đóng gói v7.5 (đã thêm kiểm tra tự động toàn bộ import đóng gói & smoke-test tiến trình --child).\\n• AI trả lời bình luận bằng giọng nói qua CIT Voice Studio (http://127.0.0.1:8001), mặc định giọng NhuLoan, hỗ trợ bơm thẳng qua OpenVirtualCam v2.5+ (ADB) hoặc phát qua Loa / VB-Cable trên PC.\",\"mandatory\":false,\"signedAtMs\":1796790553958}",
-  "signature": "MEUCIG9epvR8O1yMlZJ104bw7jU/2c7rcgBa/+Tl4xom/Mu6AiEA6EYsh1rTAzgGpUO28K2Ft+EiAb2+zBGHiB2Mz5+zN9E="
+  "payload": "{\"version\":\"7.7\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.7/LiveBoxManager-Setup-v7.7.exe\",\"sha256\":\"1aaf9476cc70bdd03119ee99756820261d076361eb4526033c02065832bf80d9\",\"releaseNotes\":\"LiveBox Manager v7.7:\\n• Chuyển CitVoiceClient sang httpx (bỏ qua proxy/VPN) để hết lỗi ngắt kết nối WinError 10054 khi gọi CIT Voice Studio.\\n• Hiển thị hướng dẫn rõ khi CIT Voice Studio chưa mở trên máy hoặc Laptop chưa bật Truy cập LAN (WinError 10061).\\n• Gồm đầy đủ đọc bình luận giọng NhuLoan + bơm OpenVirtualCam v2.5+ (ADB) / Loa PC.\",\"mandatory\":false,\"signedAtMs\":1796791346248}",
+  "signature": "MEUCIHeYFDwaP4nb7GxfNrKuUAe9vBJbQBex8uRRDwH+kOyQAiEAtdWSG2Ugir7b+PgkYNd5VDHZ8rcDgmHsk4MIEG60P9A="
 }
