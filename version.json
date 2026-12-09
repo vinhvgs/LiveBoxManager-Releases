@@ -1,9 +1,9 @@
 {
-  "version": "7.9",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.9/LiveBoxManager-Setup-v7.9.exe",
-  "sha256": "2008c840f79bc043335981cf4aa7318b2c6564c9d27574185aae3802a446eab5",
-  "releaseNotes": "LiveBox Manager v7.9:\n• Tách riêng & nâng cấp âm thanh thông báo nổi bật bằng WAV tổng hợp (44.1kHz): tiếng chuông Cha-ching 3 nốt rực rỡ khi nổ đơn ('🔔 Đơn') và tiếng Pop 2 nốt ấm gọn khi có bình luận mới ('💬 BL').\n• Làm gọn đẹp hẳn cột Giỏ hàng & Ghim 1-click: thanh '📌 ĐANG GHIM' spotlight 1 dòng nổi bật, thẻ sản phẩm 2 hàng đều tăm tắp, badge 'Bán X · GMV' & 'Đang ghim' rõ nét, bỏ dòng thừa gây rối mắt.\n• Bao gồm toàn bộ giao diện Sáng (Daylight Studio), Hero Board đỏ toàn phần 9 chỉ số (CTR/ERR/CVR) và sửa kẹt nhập ô bình luận từ v7.8.",
+  "version": "8.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.0/LiveBoxManager-Setup-v8.0.exe",
+  "sha256": "939bce26364017e204cbf92fc20e10dc62a868bca77817c55f9bf169c4ac3380",
+  "releaseNotes": "LiveBox Manager v8.0:\n• Nâng cấp toàn bộ thông báo đơn hàng, tổng kết phiên LIVE, cảnh báo lỗi & CAPTCHA sang Telegram HTML (parse_mode=\"HTML\") gọn gàng, sạch sẽ, không còn lặp chữ.\n• Giữ đồng nhất tiêu đề '🛍️ ĐƠN HÀNG MỚI' cho cả tin tăng tổng (TĂNG N ĐƠN, CHƯA CÓ CHI TIẾT) lẫn đơn chi tiết, đưa phần đối soát vào blockquote nổi bật, tự escape HTML an toàn & auto fallback plain-text nếu cần.\n• Bao gồm toàn bộ nâng cấp từ v7.8–v7.9 (Daylight Studio, Hero Board đỏ 9 chỉ số, tách âm báo Đơn/Bình luận, Giỏ hàng & Ghim gọn đẹp).",
   "mandatory": false,
-  "payload": "{\"version\":\"7.9\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v7.9/LiveBoxManager-Setup-v7.9.exe\",\"sha256\":\"2008c840f79bc043335981cf4aa7318b2c6564c9d27574185aae3802a446eab5\",\"releaseNotes\":\"LiveBox Manager v7.9:\\n• Tách riêng & nâng cấp âm thanh thông báo nổi bật bằng WAV tổng hợp (44.1kHz): tiếng chuông Cha-ching 3 nốt rực rỡ khi nổ đơn ('🔔 Đơn') và tiếng Pop 2 nốt ấm gọn khi có bình luận mới ('💬 BL').\\n• Làm gọn đẹp hẳn cột Giỏ hàng & Ghim 1-click: thanh '📌 ĐANG GHIM' spotlight 1 dòng nổi bật, thẻ sản phẩm 2 hàng đều tăm tắp, badge 'Bán X · GMV' & 'Đang ghim' rõ nét, bỏ dòng thừa gây rối mắt.\\n• Bao gồm toàn bộ giao diện Sáng (Daylight Studio), Hero Board đỏ toàn phần 9 chỉ số (CTR/ERR/CVR) và sửa kẹt nhập ô bình luận từ v7.8.\",\"mandatory\":false,\"signedAtMs\":1796795627938}",
-  "signature": "MEYCIQDPx1IqdfMJh5khPKrUbXVZtEcKpi4nOoRbrZlBdkyPCwIhAIB9vIbv3PYS6R9A2Q5tfJplH0fui3/l43jO/unKxzUx"
+  "payload": "{\"version\":\"8.0\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v8.0/LiveBoxManager-Setup-v8.0.exe\",\"sha256\":\"939bce26364017e204cbf92fc20e10dc62a868bca77817c55f9bf169c4ac3380\",\"signedAtMs\":1796798228946}",
+  "signature": "MEQCIFqWwyq46J1lOUXbBKDbgfU83Blv3gzrWF/0U4z2B8ALAiA6WaC7LbWFGYFQBBhJ+mMnSjgLnGmnUOGTwN1WiOoczg=="
 }
