@@ -1,9 +1,9 @@
 {
-  "version": "9.3",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.3/LiveBoxManager-Setup-v9.3.exe",
-  "sha256": "14cd1612ddef5d3fc9614e53d436d0f6baf40deeb8a24d0e65bda9a507ce7956",
-  "releaseNotes": "LiveBox Manager v9.3:\n• Tăng gấp đôi cỡ chữ trong khung 3 cụm thẻ chỉ số LIVE (tiêu đề nhóm 16px, nhãn chỉ số 18.5px, số chính 34px, mô tả phụ 16.5px), căn lại tỉ lệ từng ô để hiển thị sắc nét, dễ đọc từ xa mà không bị cắt chữ.",
+  "version": "9.4",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.4/LiveBoxManager-Setup-v9.4.exe",
+  "sha256": "3a78713d357f9346ce602d5e1e94e13379c718b48960b6127e2e819eef3a6bc9",
+  "releaseNotes": "LiveBox Manager v9.4:\n• Báo Telegram đầy đủ khi lỗi Ghim SP / Bình luận AI / Voice AI, sửa lỗi sót log [AI gửi thất bại] và cảnh báo ngay 🚨 khi Auto Ghim hoặc Auto AI bị tắt đột ngột (kèm phân biệt dừng chủ động để không báo giả).\n• Thêm nút 📺 Xem LIVE trên Bảng Điều Hành LIVE: mở cửa sổ riêng gọn nhẹ chỉ hiển thị video livestream (chọn chất lượng, ghim nổi 📌, mặc định tắt tiếng 🔇 tránh dội mic khi đang live).",
   "mandatory": false,
-  "payload": "{\"version\":\"9.3\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.3/LiveBoxManager-Setup-v9.3.exe\",\"sha256\":\"14cd1612ddef5d3fc9614e53d436d0f6baf40deeb8a24d0e65bda9a507ce7956\",\"releaseNotes\":\"LiveBox Manager v9.3:\\n• Tăng gấp đôi cỡ chữ trong khung 3 cụm thẻ chỉ số LIVE (tiêu đề nhóm 16px, nhãn chỉ số 18.5px, số chính 34px, mô tả phụ 16.5px), căn lại tỉ lệ từng ô để hiển thị sắc nét, dễ đọc từ xa mà không bị cắt chữ.\",\"signedAtMs\":1796890251922}",
-  "signature": "MEUCIGT3rRHWABFn4vgAK25ukhvYbB0ZfT1T58/nr9a/EfyBAiEAx66rnLjTEOTim6auuCaI9NpGkoJr1wUaLPIgUCLGokI="
+  "payload": "{\"version\":\"9.4\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.4/LiveBoxManager-Setup-v9.4.exe\",\"sha256\":\"3a78713d357f9346ce602d5e1e94e13379c718b48960b6127e2e819eef3a6bc9\",\"releaseNotes\":\"LiveBox Manager v9.4:\\n• Báo Telegram đầy đủ khi lỗi Ghim SP / Bình luận AI / Voice AI, sửa lỗi sót log [AI gửi thất bại] và cảnh báo ngay 🚨 khi Auto Ghim hoặc Auto AI bị tắt đột ngột (kèm phân biệt dừng chủ động để không báo giả).\\n• Thêm nút 📺 Xem LIVE trên Bảng Điều Hành LIVE: mở cửa sổ riêng gọn nhẹ chỉ hiển thị video livestream (chọn chất lượng, ghim nổi 📌, mặc định tắt tiếng 🔇 tránh dội mic khi đang live).\",\"signedAtMs\":1796903658639}",
+  "signature": "MEQCIDZuVouY5ApjaEa96655W75EzOwxENhkhD+JavM3ASg1AiA2WYakrSqc0nfSotz+xpyqZRfVstlY0iNRcV22TkGXfQ=="
 }
