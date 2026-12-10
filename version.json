@@ -1,9 +1,9 @@
 {
-  "version": "9.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.2/LiveBoxManager-Setup-v9.2.exe",
-  "sha256": "cd4a29bd903a0f89feeb2539f23d047bc81f0b71a06e2d557ae2feb758e7247c",
-  "releaseNotes": "LiveBox Manager v9.2:\n• Thiết kế lại 9 chỉ số trên Bảng LIVE thành 3 cụm thẻ phễu liền mạch (Tốc độ & Hiệu suất · Lưu lượng & Tương tác · Phễu chuyển đổi) trên 1 hàng gọn đẹp, loại bỏ khoảng trống rời rạc và tăng không gian hiển thị cho 3 cột bên dưới.\n• Tăng kích thước chữ ~1.5× trên toàn bộ Bảng Điều Hành LIVE (Đơn hàng, Bình luận & Trả lời trực tiếp, Giỏ hàng & Ghim 1-Click) và căn chỉnh lại độ rộng cột/nút sắc nét, không cắt chữ.",
+  "version": "9.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.3/LiveBoxManager-Setup-v9.3.exe",
+  "sha256": "14cd1612ddef5d3fc9614e53d436d0f6baf40deeb8a24d0e65bda9a507ce7956",
+  "releaseNotes": "LiveBox Manager v9.3:\n• Tăng gấp đôi cỡ chữ trong khung 3 cụm thẻ chỉ số LIVE (tiêu đề nhóm 16px, nhãn chỉ số 18.5px, số chính 34px, mô tả phụ 16.5px), căn lại tỉ lệ từng ô để hiển thị sắc nét, dễ đọc từ xa mà không bị cắt chữ.",
   "mandatory": false,
-  "payload": "{\"version\":\"9.2\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.2/LiveBoxManager-Setup-v9.2.exe\",\"sha256\":\"cd4a29bd903a0f89feeb2539f23d047bc81f0b71a06e2d557ae2feb758e7247c\",\"releaseNotes\":\"LiveBox Manager v9.2:\\n• Thiết kế lại 9 chỉ số trên Bảng LIVE thành 3 cụm thẻ phễu liền mạch (Tốc độ & Hiệu suất · Lưu lượng & Tương tác · Phễu chuyển đổi) trên 1 hàng gọn đẹp, loại bỏ khoảng trống rời rạc và tăng không gian hiển thị cho 3 cột bên dưới.\\n• Tăng kích thước chữ ~1.5× trên toàn bộ Bảng Điều Hành LIVE (Đơn hàng, Bình luận & Trả lời trực tiếp, Giỏ hàng & Ghim 1-Click) và căn chỉnh lại độ rộng cột/nút sắc nét, không cắt chữ.\",\"signedAtMs\":1796888390125}",
-  "signature": "MEUCIQCtK1KdrsCBKRhO78LyVR6km1lrWT+BPKuy2LIR3PNnkwIgD5WpQicCRmHz5PpzE2ZKtUMfMnwJQ+jJDksTE8vv+tM="
+  "payload": "{\"version\":\"9.3\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.3/LiveBoxManager-Setup-v9.3.exe\",\"sha256\":\"14cd1612ddef5d3fc9614e53d436d0f6baf40deeb8a24d0e65bda9a507ce7956\",\"releaseNotes\":\"LiveBox Manager v9.3:\\n• Tăng gấp đôi cỡ chữ trong khung 3 cụm thẻ chỉ số LIVE (tiêu đề nhóm 16px, nhãn chỉ số 18.5px, số chính 34px, mô tả phụ 16.5px), căn lại tỉ lệ từng ô để hiển thị sắc nét, dễ đọc từ xa mà không bị cắt chữ.\",\"signedAtMs\":1796890251922}",
+  "signature": "MEUCIGT3rRHWABFn4vgAK25ukhvYbB0ZfT1T58/nr9a/EfyBAiEAx66rnLjTEOTim6auuCaI9NpGkoJr1wUaLPIgUCLGokI="
 }
