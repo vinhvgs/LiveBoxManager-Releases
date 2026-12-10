@@ -1,9 +1,9 @@
 {
-  "version": "9.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.1/LiveBoxManager-Setup-v9.1.exe",
-  "sha256": "2de809c7694da3c5252564be7057fa4803786d1be2c0d8fa91ab3a510cadc4de",
-  "releaseNotes": "LiveBox Manager v9.1:\n• Lưu tạm dữ liệu phiên LIVE (bình luận, đơn hàng, tương tác shop, KPI, tim/follow/share, AI học nóng trong phiên) giúp thoát tool mở lại giữa phiên LIVE không bị mất dữ liệu; tự động xóa sạch khi kết thúc phiên LIVE hoặc sang phiên mới.\n• Chặn tuyệt đối câu \"Shop chưa có thông tin\" (và các biến thể) ở cả AI lẫn Voice TTS — cấm cứng trong Prompt và lọc tự động trước khi đọc Voice/gửi chat.",
+  "version": "9.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.2/LiveBoxManager-Setup-v9.2.exe",
+  "sha256": "cd4a29bd903a0f89feeb2539f23d047bc81f0b71a06e2d557ae2feb758e7247c",
+  "releaseNotes": "LiveBox Manager v9.2:\n• Thiết kế lại 9 chỉ số trên Bảng LIVE thành 3 cụm thẻ phễu liền mạch (Tốc độ & Hiệu suất · Lưu lượng & Tương tác · Phễu chuyển đổi) trên 1 hàng gọn đẹp, loại bỏ khoảng trống rời rạc và tăng không gian hiển thị cho 3 cột bên dưới.\n• Tăng kích thước chữ ~1.5× trên toàn bộ Bảng Điều Hành LIVE (Đơn hàng, Bình luận & Trả lời trực tiếp, Giỏ hàng & Ghim 1-Click) và căn chỉnh lại độ rộng cột/nút sắc nét, không cắt chữ.",
   "mandatory": false,
-  "payload": "{\"version\":\"9.1\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.1/LiveBoxManager-Setup-v9.1.exe\",\"sha256\":\"2de809c7694da3c5252564be7057fa4803786d1be2c0d8fa91ab3a510cadc4de\",\"releaseNotes\":\"LiveBox Manager v9.1:\\n• Lưu tạm dữ liệu phiên LIVE (bình luận, đơn hàng, tương tác shop, KPI, tim/follow/share, AI học nóng trong phiên) giúp thoát tool mở lại giữa phiên LIVE không bị mất dữ liệu; tự động xóa sạch khi kết thúc phiên LIVE hoặc sang phiên mới.\\n• Chặn tuyệt đối câu \\\"Shop chưa có thông tin\\\" (và các biến thể) ở cả AI lẫn Voice TTS — cấm cứng trong Prompt và lọc tự động trước khi đọc Voice/gửi chat.\",\"signedAtMs\":1796878941043}",
-  "signature": "MEYCIQDlKc/Bgtf5Rl5vex/uU6MkQF3f0rU9cEZJelieJKf3BgIhAMm7TkndEvTMi4z3BomraMe29FZ+vsa558N2U8NVwAZN"
+  "payload": "{\"version\":\"9.2\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.2/LiveBoxManager-Setup-v9.2.exe\",\"sha256\":\"cd4a29bd903a0f89feeb2539f23d047bc81f0b71a06e2d557ae2feb758e7247c\",\"releaseNotes\":\"LiveBox Manager v9.2:\\n• Thiết kế lại 9 chỉ số trên Bảng LIVE thành 3 cụm thẻ phễu liền mạch (Tốc độ & Hiệu suất · Lưu lượng & Tương tác · Phễu chuyển đổi) trên 1 hàng gọn đẹp, loại bỏ khoảng trống rời rạc và tăng không gian hiển thị cho 3 cột bên dưới.\\n• Tăng kích thước chữ ~1.5× trên toàn bộ Bảng Điều Hành LIVE (Đơn hàng, Bình luận & Trả lời trực tiếp, Giỏ hàng & Ghim 1-Click) và căn chỉnh lại độ rộng cột/nút sắc nét, không cắt chữ.\",\"signedAtMs\":1796888390125}",
+  "signature": "MEUCIQCtK1KdrsCBKRhO78LyVR6km1lrWT+BPKuy2LIR3PNnkwIgD5WpQicCRmHz5PpzE2ZKtUMfMnwJQ+jJDksTE8vv+tM="
 }
