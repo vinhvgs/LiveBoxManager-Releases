@@ -1,9 +1,9 @@
 {
-  "version": "9.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.4/LiveBoxManager-Setup-v9.4.exe",
-  "sha256": "3a78713d357f9346ce602d5e1e94e13379c718b48960b6127e2e819eef3a6bc9",
-  "releaseNotes": "LiveBox Manager v9.4:\n• Báo Telegram đầy đủ khi lỗi Ghim SP / Bình luận AI / Voice AI, sửa lỗi sót log [AI gửi thất bại] và cảnh báo ngay 🚨 khi Auto Ghim hoặc Auto AI bị tắt đột ngột (kèm phân biệt dừng chủ động để không báo giả).\n• Thêm nút 📺 Xem LIVE trên Bảng Điều Hành LIVE: mở cửa sổ riêng gọn nhẹ chỉ hiển thị video livestream (chọn chất lượng, ghim nổi 📌, mặc định tắt tiếng 🔇 tránh dội mic khi đang live).",
+  "version": "9.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.5/LiveBoxManager-Setup-v9.5.exe",
+  "sha256": "949b241e7131b63c3338d3402365b76fd6ba50194c59cd8439b8a759f0f1b067",
+  "releaseNotes": "LiveBox Manager v9.5:\n• Môi Trường Ảo tích hợp sẵn cho từng profile (công tắc bật/tắt ngay trên thẻ máy, Proxy HTTP/HTTPS/SOCKS5 có user:pass, chặn rò WebRTC, vân tay trình duyệt cố định, chạy độc lập không cần bật GemLogin) + chế độ liên kết GemLogin Local API kèm tìm kiếm nhanh profile.\n• Sửa lỗi âm thông báo rơi về tiếng hệ thống Windows và nâng cấp âm thông báo riêng biệt kiểu iPhone cho Nổ Đơn (3 nốt chuông sáng) và Bình Luận (2 nốt pop êm).",
   "mandatory": false,
-  "payload": "{\"version\":\"9.4\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.4/LiveBoxManager-Setup-v9.4.exe\",\"sha256\":\"3a78713d357f9346ce602d5e1e94e13379c718b48960b6127e2e819eef3a6bc9\",\"releaseNotes\":\"LiveBox Manager v9.4:\\n• Báo Telegram đầy đủ khi lỗi Ghim SP / Bình luận AI / Voice AI, sửa lỗi sót log [AI gửi thất bại] và cảnh báo ngay 🚨 khi Auto Ghim hoặc Auto AI bị tắt đột ngột (kèm phân biệt dừng chủ động để không báo giả).\\n• Thêm nút 📺 Xem LIVE trên Bảng Điều Hành LIVE: mở cửa sổ riêng gọn nhẹ chỉ hiển thị video livestream (chọn chất lượng, ghim nổi 📌, mặc định tắt tiếng 🔇 tránh dội mic khi đang live).\",\"signedAtMs\":1796903658639}",
-  "signature": "MEQCIDZuVouY5ApjaEa96655W75EzOwxENhkhD+JavM3ASg1AiA2WYakrSqc0nfSotz+xpyqZRfVstlY0iNRcV22TkGXfQ=="
+  "payload": "{\"version\":\"9.5\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.5/LiveBoxManager-Setup-v9.5.exe\",\"sha256\":\"949b241e7131b63c3338d3402365b76fd6ba50194c59cd8439b8a759f0f1b067\",\"releaseNotes\":\"LiveBox Manager v9.5:\\n• Môi Trường Ảo tích hợp sẵn cho từng profile (công tắc bật/tắt ngay trên thẻ máy, Proxy HTTP/HTTPS/SOCKS5 có user:pass, chặn rò WebRTC, vân tay trình duyệt cố định, chạy độc lập không cần bật GemLogin) + chế độ liên kết GemLogin Local API kèm tìm kiếm nhanh profile.\\n• Sửa lỗi âm thông báo rơi về tiếng hệ thống Windows và nâng cấp âm thông báo riêng biệt kiểu iPhone cho Nổ Đơn (3 nốt chuông sáng) và Bình Luận (2 nốt pop êm).\",\"signedAtMs\":1796961029361}",
+  "signature": "MEUCIQCcp+kg3DLcIeaogzL32bUuQEC0mcvhRjohXRliNvrwFgIgWznSs29jntuOOgVQvL5cMYpwyriTrVwaavKlEst27ic="
 }
