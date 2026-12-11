@@ -1,9 +1,9 @@
 {
-  "version": "9.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.5/LiveBoxManager-Setup-v9.5.exe",
-  "sha256": "949b241e7131b63c3338d3402365b76fd6ba50194c59cd8439b8a759f0f1b067",
-  "releaseNotes": "LiveBox Manager v9.5:\n• Môi Trường Ảo tích hợp sẵn cho từng profile (công tắc bật/tắt ngay trên thẻ máy, Proxy HTTP/HTTPS/SOCKS5 có user:pass, chặn rò WebRTC, vân tay trình duyệt cố định, chạy độc lập không cần bật GemLogin) + chế độ liên kết GemLogin Local API kèm tìm kiếm nhanh profile.\n• Sửa lỗi âm thông báo rơi về tiếng hệ thống Windows và nâng cấp âm thông báo riêng biệt kiểu iPhone cho Nổ Đơn (3 nốt chuông sáng) và Bình Luận (2 nốt pop êm).",
+  "version": "9.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.6/LiveBoxManager-Setup-v9.6.exe",
+  "sha256": "f0f93e82a3233503d51bff022a71f84a1f7d090a8a8710bfefd85656f5f5b2bb",
+  "releaseNotes": "LiveBox Manager v9.6:\n• Tự động đồng bộ User-Agent theo phiên bản Chrome thật trên máy (tự bỏ qua UA cũ như Chrome/132 khi chạy trên Chrome/159+) giúp Môi Trường Ảo không bị TikTok Shop đá chuyển hướng sang business.tiktokshop.com khi đã có Cookie.\n• Nâng cấp cơ chế tự nạp Cookie khi mở 🌐 Chrome (nạp lại ngay nếu profile Chrome rỗng hoặc đang giữ phiên khác và tự mở thẳng Dashboard Shop).",
   "mandatory": false,
-  "payload": "{\"version\":\"9.5\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.5/LiveBoxManager-Setup-v9.5.exe\",\"sha256\":\"949b241e7131b63c3338d3402365b76fd6ba50194c59cd8439b8a759f0f1b067\",\"releaseNotes\":\"LiveBox Manager v9.5:\\n• Môi Trường Ảo tích hợp sẵn cho từng profile (công tắc bật/tắt ngay trên thẻ máy, Proxy HTTP/HTTPS/SOCKS5 có user:pass, chặn rò WebRTC, vân tay trình duyệt cố định, chạy độc lập không cần bật GemLogin) + chế độ liên kết GemLogin Local API kèm tìm kiếm nhanh profile.\\n• Sửa lỗi âm thông báo rơi về tiếng hệ thống Windows và nâng cấp âm thông báo riêng biệt kiểu iPhone cho Nổ Đơn (3 nốt chuông sáng) và Bình Luận (2 nốt pop êm).\",\"signedAtMs\":1796961029361}",
-  "signature": "MEUCIQCcp+kg3DLcIeaogzL32bUuQEC0mcvhRjohXRliNvrwFgIgWznSs29jntuOOgVQvL5cMYpwyriTrVwaavKlEst27ic="
+  "payload": "{\"version\":\"9.6\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.6/LiveBoxManager-Setup-v9.6.exe\",\"sha256\":\"f0f93e82a3233503d51bff022a71f84a1f7d090a8a8710bfefd85656f5f5b2bb\",\"releaseNotes\":\"LiveBox Manager v9.6:\\n• Tự động đồng bộ User-Agent theo phiên bản Chrome thật trên máy (tự bỏ qua UA cũ như Chrome/132 khi chạy trên Chrome/159+) giúp Môi Trường Ảo không bị TikTok Shop đá chuyển hướng sang business.tiktokshop.com khi đã có Cookie.\\n• Nâng cấp cơ chế tự nạp Cookie khi mở 🌐 Chrome (nạp lại ngay nếu profile Chrome rỗng hoặc đang giữ phiên khác và tự mở thẳng Dashboard Shop).\",\"signedAtMs\":1796963063996}",
+  "signature": "MEUCIQCjyan9yrGGRv/mQcypSiYuDeY8P6BY1uienrMj8yeYiQIgFE4sx0+0br183ISYrp8Ei2DbHkpdUZMrNl+gnY7++/Y="
 }
