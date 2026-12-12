@@ -1,9 +1,9 @@
 {
-  "version": "9.10",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.10/LiveBoxManager-Setup-v9.10.exe",
-  "sha256": "db58fffa622e4eaf7f2280a1bad0eef8ab6c7aa0bc09a492432df5e4305beb9f",
-  "releaseNotes": "LiveBox Manager v9.10:\n• Vá lỗi cảnh báo giả [Rớt kết nối ADB] hiện địa chỉ IP 192.168.x.x:5555 (chưa nhập @username) khi Wi-Fi ADB chập chờn/timeout đọc ro.serialno (không cache serial rỗng, không tạo profile ma theo IP, không đổi ngược profile phần cứng thành IP).\n• Chặn cảnh báo Telegram [Rớt kết nối ADB] khi máy tính đang ở chế độ DỰ PHÒNG (Standby) để tránh spam báo giả từ máy phụ.",
+  "version": "9.11",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.11/LiveBoxManager-Setup-v9.11.exe",
+  "sha256": "7222d5f2583b900f0b56d1fd4e64feedb4ebce232fc8bdeb5561570246a7a44d",
+  "releaseNotes": "LiveBox Manager v9.11:\n- Thêm lựa chọn Nội dung đọc Voice (voice_reply tự nhiên như người thật hoặc đọc nguyên văn đúng kịch bản bình luận).\n- Tích hợp thêm Microsoft Edge TTS (vi-VN-HoaiMyNeural, vi-VN-NamMinhNeural) cho máy không cài CIT Voice Studio.\n- Nâng cấp tab Giọng nói AI (TTS) chuyển đổi linh hoạt giữa CIT Voice Studio và Microsoft Edge TTS.",
   "mandatory": false,
-  "payload": "{\"version\":\"9.10\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.10/LiveBoxManager-Setup-v9.10.exe\",\"sha256\":\"db58fffa622e4eaf7f2280a1bad0eef8ab6c7aa0bc09a492432df5e4305beb9f\",\"releaseNotes\":\"LiveBox Manager v9.10:\\n• Vá lỗi cảnh báo giả [Rớt kết nối ADB] hiện địa chỉ IP 192.168.x.x:5555 (chưa nhập @username) khi Wi-Fi ADB chập chờn/timeout đọc ro.serialno (không cache serial rỗng, không tạo profile ma theo IP, không đổi ngược profile phần cứng thành IP).\\n• Chặn cảnh báo Telegram [Rớt kết nối ADB] khi máy tính đang ở chế độ DỰ PHÒNG (Standby) để tránh spam báo giả từ máy phụ.\",\"signedAtMs\":1797020999452}",
-  "signature": "MEQCIB158D7lDtlY2qaVjHVMG53VM1eP8OvCatRN4V7bXsDIAiA5XhIdwKYLohjjW+oMcw3vPW6iXqkEngL4gyPIVebw2w=="
+  "payload": "{\"version\":\"9.11\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.11/LiveBoxManager-Setup-v9.11.exe\",\"sha256\":\"7222d5f2583b900f0b56d1fd4e64feedb4ebce232fc8bdeb5561570246a7a44d\",\"releaseNotes\":\"LiveBox Manager v9.11:\\n- Thêm lựa chọn Nội dung đọc Voice (voice_reply tự nhiên như người thật hoặc đọc nguyên văn đúng kịch bản bình luận).\\n- Tích hợp thêm Microsoft Edge TTS (vi-VN-HoaiMyNeural, vi-VN-NamMinhNeural) cho máy không cài CIT Voice Studio.\\n- Nâng cấp tab Giọng nói AI (TTS) chuyển đổi linh hoạt giữa CIT Voice Studio và Microsoft Edge TTS.\",\"signedAtMs\":1797048213921}",
+  "signature": "MEQCIA93UFRG2vMtjiN3UUupn3D4f7Ljn9szs+mioQOTZnbjAiBga54lpqh5Tzr/5/lttTGmRkgm8fvcmQvT38XBkCbrNQ=="
 }
