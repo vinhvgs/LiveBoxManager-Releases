@@ -1,9 +1,9 @@
 {
-  "version": "9.12",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.12/LiveBoxManager-Setup-v9.12.exe",
-  "sha256": "dc59676a61a85e7ec2c4612a845f1096eb20855f9c5f9bb856fc111a36dfc803",
-  "releaseNotes": "LiveBox Manager v9.12:\n- Tách Trực LIVE / Dự phòng (Standby) độc lập theo từng profile ngay trên thẻ thiết bị và menu tổng hợp.\n- Tự nối ADB Wi-Fi, Bật tất cả và cảnh báo rớt ADB lọc chính xác theo từng profile.\n- Vá lỗi khởi động Auto AI / Voice AI khi mở Bảng LIVE, hàng đợi xin khóa LIVE và tự nâng cấp luồng nghe lên Auto AI.",
+  "version": "9.13",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.13/LiveBoxManager-Setup-v9.13.exe",
+  "sha256": "bc966ea1fc98e4112a5ff5f6a3f260dd8c60a76ceccb7201577853e958f9f358",
+  "releaseNotes": "LiveBox Manager v9.13:\n- Thêm chế độ Chỉ Profile / ADB Phone cho từng profile (tắt tự nối ADB Wi-Fi và cảnh báo rớt ADB trên Telegram).\n- Thêm nút ↗ tách riêng từng hộp Profile ra cửa sổ nổi gọn (hỗ trợ Ghim trên cùng & Thu về).",
   "mandatory": false,
-  "payload": "{\"version\":\"9.12\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.12/LiveBoxManager-Setup-v9.12.exe\",\"sha256\":\"dc59676a61a85e7ec2c4612a845f1096eb20855f9c5f9bb856fc111a36dfc803\",\"releaseNotes\":\"LiveBox Manager v9.12:\\n- Tách Trực LIVE / Dự phòng (Standby) độc lập theo từng profile ngay trên thẻ thiết bị và menu tổng hợp.\\n- Tự nối ADB Wi-Fi, Bật tất cả và cảnh báo rớt ADB lọc chính xác theo từng profile.\\n- Vá lỗi khởi động Auto AI / Voice AI khi mở Bảng LIVE, hàng đợi xin khóa LIVE và tự nâng cấp luồng nghe lên Auto AI.\",\"signedAtMs\":1797053746371}",
-  "signature": "MEYCIQCHTfGHM1LHYnOUWI01ay/jzG3dpGAVADtzQk0DRVbB0QIhAMYbWerJFICikHLfEsvFDQUpA8WmcdWfiul1U2HTJFxN"
+  "payload": "{\"version\":\"9.13\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.13/LiveBoxManager-Setup-v9.13.exe\",\"sha256\":\"bc966ea1fc98e4112a5ff5f6a3f260dd8c60a76ceccb7201577853e958f9f358\",\"releaseNotes\":\"LiveBox Manager v9.13:\\n- Thêm chế độ Chỉ Profile / ADB Phone cho từng profile (tắt tự nối ADB Wi-Fi và cảnh báo rớt ADB trên Telegram).\\n- Thêm nút ↗ tách riêng từng hộp Profile ra cửa sổ nổi gọn (hỗ trợ Ghim trên cùng & Thu về).\",\"signedAtMs\":1797063248023}",
+  "signature": "MEUCIQCswR6o/d83FtfAKo1HiwCqypqeqbVtCiGzjgxNq4FP/wIgREa8xNNNbMDvll2nP2NL3XVsEYYaziHbhdwR/P/Y7Lg="
 }
