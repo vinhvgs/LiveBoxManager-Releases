@@ -1,9 +1,9 @@
 {
-  "version": "9.11",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.11/LiveBoxManager-Setup-v9.11.exe",
-  "sha256": "7222d5f2583b900f0b56d1fd4e64feedb4ebce232fc8bdeb5561570246a7a44d",
-  "releaseNotes": "LiveBox Manager v9.11:\n- Thêm lựa chọn Nội dung đọc Voice (voice_reply tự nhiên như người thật hoặc đọc nguyên văn đúng kịch bản bình luận).\n- Tích hợp thêm Microsoft Edge TTS (vi-VN-HoaiMyNeural, vi-VN-NamMinhNeural) cho máy không cài CIT Voice Studio.\n- Nâng cấp tab Giọng nói AI (TTS) chuyển đổi linh hoạt giữa CIT Voice Studio và Microsoft Edge TTS.",
+  "version": "9.12",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.12/LiveBoxManager-Setup-v9.12.exe",
+  "sha256": "dc59676a61a85e7ec2c4612a845f1096eb20855f9c5f9bb856fc111a36dfc803",
+  "releaseNotes": "LiveBox Manager v9.12:\n- Tách Trực LIVE / Dự phòng (Standby) độc lập theo từng profile ngay trên thẻ thiết bị và menu tổng hợp.\n- Tự nối ADB Wi-Fi, Bật tất cả và cảnh báo rớt ADB lọc chính xác theo từng profile.\n- Vá lỗi khởi động Auto AI / Voice AI khi mở Bảng LIVE, hàng đợi xin khóa LIVE và tự nâng cấp luồng nghe lên Auto AI.",
   "mandatory": false,
-  "payload": "{\"version\":\"9.11\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.11/LiveBoxManager-Setup-v9.11.exe\",\"sha256\":\"7222d5f2583b900f0b56d1fd4e64feedb4ebce232fc8bdeb5561570246a7a44d\",\"releaseNotes\":\"LiveBox Manager v9.11:\\n- Thêm lựa chọn Nội dung đọc Voice (voice_reply tự nhiên như người thật hoặc đọc nguyên văn đúng kịch bản bình luận).\\n- Tích hợp thêm Microsoft Edge TTS (vi-VN-HoaiMyNeural, vi-VN-NamMinhNeural) cho máy không cài CIT Voice Studio.\\n- Nâng cấp tab Giọng nói AI (TTS) chuyển đổi linh hoạt giữa CIT Voice Studio và Microsoft Edge TTS.\",\"signedAtMs\":1797048213921}",
-  "signature": "MEQCIA93UFRG2vMtjiN3UUupn3D4f7Ljn9szs+mioQOTZnbjAiBga54lpqh5Tzr/5/lttTGmRkgm8fvcmQvT38XBkCbrNQ=="
+  "payload": "{\"version\":\"9.12\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.12/LiveBoxManager-Setup-v9.12.exe\",\"sha256\":\"dc59676a61a85e7ec2c4612a845f1096eb20855f9c5f9bb856fc111a36dfc803\",\"releaseNotes\":\"LiveBox Manager v9.12:\\n- Tách Trực LIVE / Dự phòng (Standby) độc lập theo từng profile ngay trên thẻ thiết bị và menu tổng hợp.\\n- Tự nối ADB Wi-Fi, Bật tất cả và cảnh báo rớt ADB lọc chính xác theo từng profile.\\n- Vá lỗi khởi động Auto AI / Voice AI khi mở Bảng LIVE, hàng đợi xin khóa LIVE và tự nâng cấp luồng nghe lên Auto AI.\",\"signedAtMs\":1797053746371}",
+  "signature": "MEYCIQCHTfGHM1LHYnOUWI01ay/jzG3dpGAVADtzQk0DRVbB0QIhAMYbWerJFICikHLfEsvFDQUpA8WmcdWfiul1U2HTJFxN"
 }
