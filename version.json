@@ -1,9 +1,9 @@
 {
-  "version": "9.13",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.13/LiveBoxManager-Setup-v9.13.exe",
-  "sha256": "bc966ea1fc98e4112a5ff5f6a3f260dd8c60a76ceccb7201577853e958f9f358",
-  "releaseNotes": "LiveBox Manager v9.13:\n- Thêm chế độ Chỉ Profile / ADB Phone cho từng profile (tắt tự nối ADB Wi-Fi và cảnh báo rớt ADB trên Telegram).\n- Thêm nút ↗ tách riêng từng hộp Profile ra cửa sổ nổi gọn (hỗ trợ Ghim trên cùng & Thu về).",
+  "version": "9.14",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.14/LiveBoxManager-Setup-v9.14.exe",
+  "sha256": "dbe8604645c74785e289f1cfda6fb6b4122250bfddac9a79707f2fadca54326e",
+  "releaseNotes": "LiveBox Manager v9.14:\n- Thêm tab \"🎙 MC Voice Bán Hàng\" gắn riêng từng Profile (chỉ dùng CIT Voice Studio): AI soạn kịch bản nói tự nhiên có dấu câu & ngắt nghỉ (6–60 đoạn), ước tính/hiển thị tổng thời lượng mỗi vòng, dựng sẵn cache WAV local, phát liên tục & tự dừng cuối câu nhường bình luận khách rồi đọc tiếp.\n- Sửa lỗi mất mũi tên xổ xuống chọn giọng ở tab Giọng nói AI (TTS) và toàn bộ ô chọn dropdown trên giao diện sáng.",
   "mandatory": false,
-  "payload": "{\"version\":\"9.13\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.13/LiveBoxManager-Setup-v9.13.exe\",\"sha256\":\"bc966ea1fc98e4112a5ff5f6a3f260dd8c60a76ceccb7201577853e958f9f358\",\"releaseNotes\":\"LiveBox Manager v9.13:\\n- Thêm chế độ Chỉ Profile / ADB Phone cho từng profile (tắt tự nối ADB Wi-Fi và cảnh báo rớt ADB trên Telegram).\\n- Thêm nút ↗ tách riêng từng hộp Profile ra cửa sổ nổi gọn (hỗ trợ Ghim trên cùng & Thu về).\",\"signedAtMs\":1797063248023}",
-  "signature": "MEUCIQCswR6o/d83FtfAKo1HiwCqypqeqbVtCiGzjgxNq4FP/wIgREa8xNNNbMDvll2nP2NL3XVsEYYaziHbhdwR/P/Y7Lg="
+  "payload": "{\"version\":\"9.14\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.14/LiveBoxManager-Setup-v9.14.exe\",\"sha256\":\"dbe8604645c74785e289f1cfda6fb6b4122250bfddac9a79707f2fadca54326e\",\"releaseNotes\":\"LiveBox Manager v9.14:\\n- Thêm tab \\\"🎙 MC Voice Bán Hàng\\\" gắn riêng từng Profile (chỉ dùng CIT Voice Studio): AI soạn kịch bản nói tự nhiên có dấu câu & ngắt nghỉ (6–60 đoạn), ước tính/hiển thị tổng thời lượng mỗi vòng, dựng sẵn cache WAV local, phát liên tục & tự dừng cuối câu nhường bình luận khách rồi đọc tiếp.\\n- Sửa lỗi mất mũi tên xổ xuống chọn giọng ở tab Giọng nói AI (TTS) và toàn bộ ô chọn dropdown trên giao diện sáng.\",\"signedAtMs\":1797156998336}",
+  "signature": "MEYCIQC1lWghDZfLTX/F5qmvLBjw1H3qV5dENUw7Wn4H/M2/TwIhAMDAXvmsgyOAwCicAFZ5OB7jFuDEzdrAq6u+k0nQgJJ3"
 }
