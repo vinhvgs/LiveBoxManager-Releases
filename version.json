@@ -1,9 +1,9 @@
 {
-  "version": "9.19",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.19/LiveBoxManager-Setup-v9.19.exe",
-  "sha256": "f1f3a389d692361ff829b979d4337e27de71fcc144a44b99481db31287ce0c93",
-  "releaseNotes": "LiveBox Manager v9.19:\n- Kho Bộ Kịch Bản Mẫu dùng chung cho mọi Profile ngay tại Tab 1 Cấu Hình AI: lưu nhiều kịch bản cho các sản phẩm khác nhau, chọn trong thẻ thả xuống để xem trước/chỉnh sửa mà không làm gián đoạn LIVE.\n- Hỗ trợ ➕ Tạo mới (từ nội dung đang mở, mẫu trống, hoặc nhập thẳng file .txt), 💾 Lưu mẫu, 📝 Đổi tên, 🗑 Xóa, cảnh báo chống mất chữ khi đang sửa dở, và nút ⚡ Áp dụng ngay để đẩy nóng kịch bản vào phiên LIVE đang chạy không cần đóng cửa sổ.\n- Đồng bộ kho kịch bản mẫu với Tab 💡 Học và Backup .zip để mang trọn bộ kịch bản sản phẩm sang máy khác.",
+  "version": "9.20",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.20/LiveBoxManager-Setup-v9.20.exe",
+  "sha256": "62d69119dc00f93b3fbe76ac963d74497e3610f24d7dcfcae4313c304e6e7829",
+  "releaseNotes": "LiveBox Manager v9.20:\n- Vá dứt điểm lỗi văng app đột ngột (0xC0000005) khi bấm 💾 Lưu mẫu hoặc ⚡ Áp dụng ngay nhiều lần giữa các Profile trong Cấu Hình AI (lỗi Nuitka + PySide6 refcount trên QTimer.singleShot 3 tham số).\n- Thêm kiểm tra tự động AST toàn dự án ngăn tuyệt đối lỗi này tái diễn.",
   "mandatory": false,
-  "payload": "{\"version\":\"9.19\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.19/LiveBoxManager-Setup-v9.19.exe\",\"sha256\":\"f1f3a389d692361ff829b979d4337e27de71fcc144a44b99481db31287ce0c93\",\"releaseNotes\":\"LiveBox Manager v9.19:\\n- Kho Bộ Kịch Bản Mẫu dùng chung cho mọi Profile ngay tại Tab 1 Cấu Hình AI: lưu nhiều kịch bản cho các sản phẩm khác nhau, chọn trong thẻ thả xuống để xem trước/chỉnh sửa mà không làm gián đoạn LIVE.\\n- Hỗ trợ ➕ Tạo mới (từ nội dung đang mở, mẫu trống, hoặc nhập thẳng file .txt), 💾 Lưu mẫu, 📝 Đổi tên, 🗑 Xóa, cảnh báo chống mất chữ khi đang sửa dở, và nút ⚡ Áp dụng ngay để đẩy nóng kịch bản vào phiên LIVE đang chạy không cần đóng cửa sổ.\\n- Đồng bộ kho kịch bản mẫu với Tab 💡 Học và Backup .zip để mang trọn bộ kịch bản sản phẩm sang máy khác.\",\"signedAtMs\":1797228817584}",
-  "signature": "MEUCIGAQfeuEvKdKS/3CdJePC4IrzQBEjB+z70k1aw334ozmAiEApX9nvzw23FatrioSrJ2BXgA+0DiKEyHO9/8qdHLMp9U="
+  "payload": "{\"version\":\"9.20\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.20/LiveBoxManager-Setup-v9.20.exe\",\"sha256\":\"62d69119dc00f93b3fbe76ac963d74497e3610f24d7dcfcae4313c304e6e7829\",\"releaseNotes\":\"LiveBox Manager v9.20:\\n- Vá dứt điểm lỗi văng app đột ngột (0xC0000005) khi bấm 💾 Lưu mẫu hoặc ⚡ Áp dụng ngay nhiều lần giữa các Profile trong Cấu Hình AI (lỗi Nuitka + PySide6 refcount trên QTimer.singleShot 3 tham số).\\n- Thêm kiểm tra tự động AST toàn dự án ngăn tuyệt đối lỗi này tái diễn.\",\"signedAtMs\":1797229540004}",
+  "signature": "MEQCIBNKK0c3+1mTIFbd5jPCFb5dYCT06NCXm2h5n4tk2eUVAiBlppUJSCuOxaVLqaK6O/VXV2rMpacMk2AI/Z8m4vM94Q=="
 }
