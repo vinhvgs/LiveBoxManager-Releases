@@ -1,9 +1,9 @@
 {
-  "version": "9.20",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.20/LiveBoxManager-Setup-v9.20.exe",
-  "sha256": "62d69119dc00f93b3fbe76ac963d74497e3610f24d7dcfcae4313c304e6e7829",
-  "releaseNotes": "LiveBox Manager v9.20:\n- Vá dứt điểm lỗi văng app đột ngột (0xC0000005) khi bấm 💾 Lưu mẫu hoặc ⚡ Áp dụng ngay nhiều lần giữa các Profile trong Cấu Hình AI (lỗi Nuitka + PySide6 refcount trên QTimer.singleShot 3 tham số).\n- Thêm kiểm tra tự động AST toàn dự án ngăn tuyệt đối lỗi này tái diễn.",
+  "version": "9.21",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.21/LiveBoxManager-Setup-v9.21.exe",
+  "sha256": "036c799f14ab9b1dc48d877047f528ec3eeb2b0c68eb9625d21e9a10bcd931a1",
+  "releaseNotes": "LiveBox Manager v9.21:\n- Thêm nút \"＋ Tạo Profile\" ngay trên thanh công cụ chính và màn hình trống (cùng nâng cấp hộp tạo mới trong Quản lý Profile) để tạo nhanh Profile Offline / độc lập không cần cắm cáp điện thoại ADB.\n- Hộp tạo Profile Offline hỗ trợ: tự sinh mã ID chuẩn từ tên, điền sẵn @username TikTok, chọn chế độ Chỉ Profile/Offline hoặc Điện thoại ADB, chọn sẵn Bộ kịch bản mẫu từ kho chung, copy nhanh cài đặt AI/Ghim/Mồi từ profile có sẵn (không dính Cookie cũ) và bật sẵn Môi trường ảo tự sinh vân tay trình duyệt.",
   "mandatory": false,
-  "payload": "{\"version\":\"9.20\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.20/LiveBoxManager-Setup-v9.20.exe\",\"sha256\":\"62d69119dc00f93b3fbe76ac963d74497e3610f24d7dcfcae4313c304e6e7829\",\"releaseNotes\":\"LiveBox Manager v9.20:\\n- Vá dứt điểm lỗi văng app đột ngột (0xC0000005) khi bấm 💾 Lưu mẫu hoặc ⚡ Áp dụng ngay nhiều lần giữa các Profile trong Cấu Hình AI (lỗi Nuitka + PySide6 refcount trên QTimer.singleShot 3 tham số).\\n- Thêm kiểm tra tự động AST toàn dự án ngăn tuyệt đối lỗi này tái diễn.\",\"signedAtMs\":1797229540004}",
-  "signature": "MEQCIBNKK0c3+1mTIFbd5jPCFb5dYCT06NCXm2h5n4tk2eUVAiBlppUJSCuOxaVLqaK6O/VXV2rMpacMk2AI/Z8m4vM94Q=="
+  "payload": "{\"version\":\"9.21\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxManager-Releases/releases/download/v9.21/LiveBoxManager-Setup-v9.21.exe\",\"sha256\":\"036c799f14ab9b1dc48d877047f528ec3eeb2b0c68eb9625d21e9a10bcd931a1\",\"releaseNotes\":\"LiveBox Manager v9.21:\\n- Thêm nút \\\"＋ Tạo Profile\\\" ngay trên thanh công cụ chính và màn hình trống (cùng nâng cấp hộp tạo mới trong Quản lý Profile) để tạo nhanh Profile Offline / độc lập không cần cắm cáp điện thoại ADB.\\n- Hộp tạo Profile Offline hỗ trợ: tự sinh mã ID chuẩn từ tên, điền sẵn @username TikTok, chọn chế độ Chỉ Profile/Offline hoặc Điện thoại ADB, chọn sẵn Bộ kịch bản mẫu từ kho chung, copy nhanh cài đặt AI/Ghim/Mồi từ profile có sẵn (không dính Cookie cũ) và bật sẵn Môi trường ảo tự sinh vân tay trình duyệt.\",\"signedAtMs\":1797241084994}",
+  "signature": "MEYCIQDY0pB74p6YpzGhgjnssNg09czUJIQ6KvJB9Rm71mSYDgIhAPOzxHCmXefGTp2TFtXGXsPXJiEIJ9w4uiXDtXacpQMy"
 }
